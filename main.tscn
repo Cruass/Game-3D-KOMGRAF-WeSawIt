@@ -8,6 +8,8 @@
 [ext_resource type="Texture2D" uid="uid://bmnyk2u0y4qef" path="res://Asset/pocong_scary/textures/Material.001_metallicRoughness.png" id="6_vivmo"]
 [ext_resource type="Texture2D" uid="uid://boglqs5w78h8u" path="res://Asset/pocong_scary/textures/Material.001_normal.png" id="7_2cqfq"]
 [ext_resource type="PackedScene" uid="uid://b7geirldp4ve7" path="res://bangunan_rumah_sakit.tscn" id="8_5vw27"]
+[ext_resource type="PackedScene" uid="uid://dqkf2dbyr1tls" path="res://ruang_rekam_medis_102.tscn" id="9_kek77"]
+[ext_resource type="PackedScene" uid="uid://c28wkc8kqmcv3" path="res://farmasi.tscn" id="10_4c57u"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ryps3"]
 resource_name = "Material_1"
@@ -397,3 +399,9 @@ mesh = SubResource("ArrayMesh_o3x72")
 
 [node name="BangunanRumahSakit" parent="." unique_id=901351846 instance=ExtResource("8_5vw27")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.90718603, 0, -2.0954442)
+
+[node name="RuangRekamMedis102" parent="BangunanRumahSakit" unique_id=1165141102 instance=ExtResource("9_kek77")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019852638, 1.9073486e-06, -0.03921318)
+
+[node name="Node3D" parent="BangunanRumahSakit" unique_id=1740434061 instance=ExtResource("10_4c57u")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2115006, -0.01591301, -0.43323064)
