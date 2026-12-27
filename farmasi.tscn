@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://cc1is4coga6ud" path="res://Asset/python/irfan/ruang_farmasi_101.glb" id="1_2t0l1"]
 [ext_resource type="Material" uid="uid://dwrn2lnu5fwlc" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG.tres" id="2_ubfyg"]
 [ext_resource type="Material" uid="uid://do5evkikq68bs" path="res://Asset/Textures/dinding/Wallpaper001A_1K-JPG.tres" id="3_fqha7"]
+[ext_resource type="PackedScene" uid="uid://cu1m8vi84wygk" path="res://Asset/python/sahizidan/kursi_tunggu.glb" id="3_loyq0"]
 [ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="4_gqct3"]
 [ext_resource type="PackedScene" uid="uid://cpra07l7w1hj7" path="res://Asset/external/desk-lamp/source/Tischlampe.fbx" id="6_dn3jg"]
 [ext_resource type="PackedScene" uid="uid://bq31hf2t5gifx" path="res://Asset/external/easy_to_order_oxycodone_online/scene.gltf" id="7_tbg4l"]
@@ -23,7 +24,6 @@
 [ext_resource type="PackedScene" uid="uid://b14csvnslcr1o" path="res://Asset/external/wheelchair_01/wheelchair_01_1k.gltf" id="21_3x5jv"]
 [ext_resource type="PackedScene" uid="uid://sv2n4licgbr5" path="res://Asset/external/screen_led/scene.gltf" id="22_5c2jj"]
 [ext_resource type="PackedScene" uid="uid://dlkvtvlole8id" path="res://Asset/external/fire_safety_cabinet_003/scene.gltf" id="23_kuoif"]
-[ext_resource type="PackedScene" uid="uid://bfy3bv3bjlr1u" path="res://Asset/external/waiting_chair/scene.gltf" id="24_vidoq"]
 [ext_resource type="PackedScene" uid="uid://dnn75g3wxs3th" path="res://Asset/external/gallinera_table_4k.gltf/gallinera_table_4k.gltf" id="25_loyq0"]
 [ext_resource type="PackedScene" uid="uid://bswhvq6yjhsdn" path="res://Asset/external/chair/scene.gltf" id="26_4ao0f"]
 
@@ -3431,6 +3431,30 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2102716, 0, 0.43206382)
 [node name="Lantai_Farmasi_101" parent="ruang_farmasi_101" index="0" unique_id=1698887363]
 material_override = ExtResource("2_ubfyg")
 
+[node name="kursi_tunggu2" parent="ruang_farmasi_101/Lantai_Farmasi_101" index="1" unique_id=1479452195 instance=ExtResource("3_loyq0")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -11.119946, 0, 3.0207684)
+
+[node name="kursi_tunggu2" parent="ruang_farmasi_101/Lantai_Farmasi_101/kursi_tunggu2" unique_id=1133078879 instance=ExtResource("3_loyq0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3270435, 0, 0.05052948)
+
+[node name="kursi_tunggu3" parent="ruang_farmasi_101/Lantai_Farmasi_101/kursi_tunggu2" unique_id=287814192 instance=ExtResource("3_loyq0")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.3847394, 0, -0.6054008)
+
+[node name="kursi_tunggu2" parent="ruang_farmasi_101/Lantai_Farmasi_101/kursi_tunggu2/kursi_tunggu3" unique_id=935862264 instance=ExtResource("3_loyq0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3270435, 0, 0.05052948)
+
+[node name="kursi_tunggu4" parent="ruang_farmasi_101/Lantai_Farmasi_101/kursi_tunggu2" unique_id=2045044342 instance=ExtResource("3_loyq0")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.2845693, 0, -2.4859803)
+
+[node name="kursi_tunggu2" parent="ruang_farmasi_101/Lantai_Farmasi_101/kursi_tunggu2/kursi_tunggu4" unique_id=1687353178 instance=ExtResource("3_loyq0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3270435, 0, 0.05052948)
+
+[node name="kursi_tunggu3" parent="ruang_farmasi_101/Lantai_Farmasi_101/kursi_tunggu2/kursi_tunggu4" unique_id=2082134520 instance=ExtResource("3_loyq0")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -2.3847394, 0, -0.6054008)
+
+[node name="kursi_tunggu2" parent="ruang_farmasi_101/Lantai_Farmasi_101/kursi_tunggu2/kursi_tunggu4/kursi_tunggu3" unique_id=68917784 instance=ExtResource("3_loyq0")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.3270435, 0, 0.05052948)
+
 [node name="Dinding_Farmasi_101" parent="ruang_farmasi_101" index="1" unique_id=260776648]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004723549, 2.3841858e-07, 0.016030788)
 material_override = ExtResource("3_fqha7")
@@ -4090,24 +4114,6 @@ transform = Transform3D(-8.742278e-09, 0, 0.2, 0, 0.2, 0, -0.2, 0, -8.742278e-09
 
 [node name="Sketchfab_Scene5" parent="." unique_id=719168843 instance=ExtResource("23_kuoif")]
 transform = Transform3D(-1.09278474e-07, 0, 2.5, 0, 2.5, 0, -2.5, 0, -1.09278474e-07, -10.839236, 0, -3.7170463)
-
-[node name="Sketchfab_Scene6" parent="." unique_id=1573170321 instance=ExtResource("24_vidoq")]
-transform = Transform3D(-0.8, 0, -6.9938224e-08, 0, 0.8, 0, 6.9938224e-08, 0, -0.8, -8.983932, 2.3841858e-07, 3.3681428)
-
-[node name="Sketchfab_Scene6" parent="Sketchfab_Scene6" unique_id=277963771 instance=ExtResource("24_vidoq")]
-transform = Transform3D(1, 0, 2.1316282e-14, 0, 1, 0, -2.1316282e-14, 0, 1, -2.955183, 2.3841858e-07, -0.015011787)
-
-[node name="Sketchfab_Scene6" parent="Sketchfab_Scene6/Sketchfab_Scene6" unique_id=495873147 instance=ExtResource("24_vidoq")]
-transform = Transform3D(1, 0, 5.684342e-14, 0, 1, 0, -5.684342e-14, 0, 1, 2.6811275, 2.3841858e-07, -1.5114207)
-
-[node name="Sketchfab_Scene6" parent="Sketchfab_Scene6/Sketchfab_Scene6/Sketchfab_Scene6" unique_id=753826482 instance=ExtResource("24_vidoq")]
-transform = Transform3D(1, 0, 5.684342e-14, 0, 1, 0, -5.684342e-14, 0, 1, -2.6247492, 2.3841858e-07, 0.001961708)
-
-[node name="Sketchfab_Scene7" parent="Sketchfab_Scene6/Sketchfab_Scene6/Sketchfab_Scene6" unique_id=502971519 instance=ExtResource("24_vidoq")]
-transform = Transform3D(1, 0, 5.684342e-14, 0, 1, 0, -5.684342e-14, 0, 1, -0.023899078, 2.3841858e-07, -2.209467)
-
-[node name="Sketchfab_Scene6" parent="Sketchfab_Scene6/Sketchfab_Scene6/Sketchfab_Scene6/Sketchfab_Scene7" unique_id=1971706479 instance=ExtResource("24_vidoq")]
-transform = Transform3D(1, 0, 5.684342e-14, 0, 1, 0, -5.684342e-14, 0, 1, -2.5759726, 2.3841858e-07, 0.03414011)
 
 [node name="gallinera_table_4k" parent="." unique_id=1129027357 instance=ExtResource("25_loyq0")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -10.897501, 1.2665987e-07, 5.4841514)
