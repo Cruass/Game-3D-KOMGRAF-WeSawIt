@@ -1,0 +1,11 @@
+Model Information:
+* title:	Medical Fridge Open
+* source:	https://sketchfab.com/3d-models/medical-fridge-open-f9765c33a44c42caab45e013ea137e1d
+* author:	KurtSteiner (https://sketchfab.com/KurtSteiner)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Medical Fridge Open" (https://sketchfab.com/3d-models/medical-fridge-open-f9765c33a44c42caab45e013ea137e1d) by KurtSteiner (https://sketchfab.com/KurtSteiner) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

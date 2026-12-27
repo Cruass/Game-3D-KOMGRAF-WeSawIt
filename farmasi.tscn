@@ -1,0 +1,199 @@
+[gd_scene format=3 uid="uid://c28wkc8kqmcv3"]
+
+[ext_resource type="PackedScene" uid="uid://cc1is4coga6ud" path="res://Asset/python/irfan/ruang_farmasi_101.glb" id="1_2t0l1"]
+[ext_resource type="Material" uid="uid://dwrn2lnu5fwlc" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG.tres" id="2_ubfyg"]
+[ext_resource type="Material" uid="uid://do5evkikq68bs" path="res://Asset/Textures/dinding/Wallpaper001A_1K-JPG.tres" id="3_fqha7"]
+[ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="4_gqct3"]
+[ext_resource type="PackedScene" uid="uid://cnlcc16wpmeih" path="res://Asset/external/3d-model.fbx (1)/3d-model.fbx" id="5_06e1s"]
+[ext_resource type="PackedScene" uid="uid://cpra07l7w1hj7" path="res://Asset/external/desk-lamp/source/Tischlampe.fbx" id="6_dn3jg"]
+[ext_resource type="PackedScene" uid="uid://bq31hf2t5gifx" path="res://Asset/external/easy_to_order_oxycodone_online/scene.gltf" id="7_tbg4l"]
+[ext_resource type="PackedScene" uid="uid://bfj3uo3108eo4" path="res://Asset/external/enamel_mugs_pack/scene.gltf" id="8_qdjsj"]
+[ext_resource type="PackedScene" uid="uid://chq0cg2ff6hii" path="res://Asset/external/game_ready_water_cooler__brochure_stand/scene.gltf" id="9_qna2m"]
+[ext_resource type="PackedScene" uid="uid://d0mm182p0h63n" path="res://Asset/external/iv-supplies/source/model.fbx" id="10_h5l0o"]
+[ext_resource type="Texture2D" uid="uid://d4dejy86w7gi5" path="res://Asset/external/iv-supplies/textures/All_Tools_albedo.jpeg" id="11_gqct3"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hodsk"]
+albedo_texture = ExtResource("11_gqct3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_evnxb"]
+albedo_texture = ExtResource("11_gqct3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_g0rq4"]
+albedo_texture = ExtResource("11_gqct3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ya56d"]
+albedo_texture = ExtResource("11_gqct3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_hd0uk"]
+albedo_texture = ExtResource("11_gqct3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2sdk3"]
+albedo_texture = ExtResource("11_gqct3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_wy034"]
+albedo_texture = ExtResource("11_gqct3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ykljm"]
+albedo_texture = ExtResource("11_gqct3")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_pxntk"]
+albedo_texture = ExtResource("11_gqct3")
+
+[node name="Node3D" type="Node3D" unique_id=1740434061]
+
+[node name="ruang_farmasi_101" parent="." unique_id=363961884 instance=ExtResource("1_2t0l1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2102716, 0, 0.43206382)
+
+[node name="Lantai_Farmasi_101" parent="ruang_farmasi_101" index="0" unique_id=1698887363]
+material_override = ExtResource("2_ubfyg")
+
+[node name="Dinding_Farmasi_101" parent="ruang_farmasi_101" index="1" unique_id=260776648]
+material_override = ExtResource("3_fqha7")
+
+[node name="loker_medis" parent="ruang_farmasi_101" unique_id=273804548 instance=ExtResource("4_gqct3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.550618, 0, 7.0881653)
+
+[node name="loker_medis2" parent="ruang_farmasi_101" unique_id=1786853245 instance=ExtResource("4_gqct3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.074045, -1.1920929e-07, 7.0941877)
+
+[node name="loker_medis3" parent="ruang_farmasi_101" unique_id=665851184 instance=ExtResource("4_gqct3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.633976, -2.3841858e-07, 7.092333)
+
+[node name="3d-model" parent="ruang_farmasi_101" unique_id=352059534 instance=ExtResource("5_06e1s")]
+transform = Transform3D(0.0100117, 0, 0.9999499, 0, 1, 0, -0.9999499, 0, 0.0100117, -7.8849306, 0, -1.3554795)
+
+[node name="Tischlampe" parent="ruang_farmasi_101" unique_id=1793969806 instance=ExtResource("6_dn3jg")]
+transform = Transform3D(0.8394544, 0, -0.54343015, 0, 1, 0, 0.54343015, 0, 0.8394544, -7.5914984, 0.67162, -1.2104402)
+
+[node name="Sketchfab_Scene" parent="ruang_farmasi_101" unique_id=1949979536 instance=ExtResource("7_tbg4l")]
+transform = Transform3D(0.1, 0, 0, 0, 0.1, 0, 0, 0, 0.1, -8.972028, 0.6938752, -0.83299947)
+
+[node name="Sketchfab_Scene2" parent="ruang_farmasi_101" unique_id=920813915 instance=ExtResource("8_qdjsj")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.052286, 1.1920929e-07, -2.6083972)
+
+[node name="GreenMug_0" parent="ruang_farmasi_101/Sketchfab_Scene2/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(920813915, 922764216) index="0" unique_id=235765123]
+transform = Transform3D(0.70710677, 0, -0.70710677, 0, 1, 0, 0.70710677, 0, 0.70710677, -0.18428278, 0.6984495, 1.3555026)
+
+[node name="Object_6" parent="ruang_farmasi_101/Sketchfab_Scene2/Sketchfab_model/root/GLTF_SceneRootNode/RedMug_1" parent_id_path=PackedInt32Array(920813915, 1839947417) index="0" unique_id=522612756]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.6141672, 0.65288186, 1.5092942)
+
+[node name="Object_8" parent="ruang_farmasi_101/Sketchfab_Scene2/Sketchfab_model/root/GLTF_SceneRootNode/WhiteMug_2" parent_id_path=PackedInt32Array(920813915, 1768578083) index="0" unique_id=1661390518]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58420515, 0.65745884, 1.6211523)
+
+[node name="Sketchfab_Scene" parent="." unique_id=1391842898 instance=ExtResource("9_qna2m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.117056, 0.075060874, -2.355102)
+
+[node name="Object_4" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/SM_Gazete_Standi_0" parent_id_path=PackedInt32Array(1391842898, 950199736) index="0" unique_id=839782691]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.32188463, -2.9538403, 0.65835434)
+
+[node name="SM_Su_Sebili_1" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(1391842898, 1220980922) index="1" unique_id=1280132757]
+transform = Transform3D(-1.2522938, 0, -0.05027802, 0, 1.2533027, 0, 0.05027802, 0, -1.2522938, -0.70358753, 1.1895976, 2.3026128)
+
+[node name="model" parent="." unique_id=2022402666 instance=ExtResource("10_h5l0o")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.2172365, 0.5948985, -2.5616522)
+
+[node name="Package_57" parent="model/Tools/N_57" parent_id_path=PackedInt32Array(2022402666, 1382563711) index="0" unique_id=1727437806]
+material_override = SubResource("StandardMaterial3D_hodsk")
+
+[node name="Case_57" parent="model/Tools/N_57" parent_id_path=PackedInt32Array(2022402666, 1382563711) index="1" unique_id=226827843]
+material_override = SubResource("StandardMaterial3D_evnxb")
+
+[node name="Needle_57" parent="model/Tools/N_57" parent_id_path=PackedInt32Array(2022402666, 1382563711) index="2" unique_id=2092636786]
+material_override = SubResource("StandardMaterial3D_g0rq4")
+
+[node name="Catheter1_1x25mm" parent="model/Tools/C_1_1x25mm" parent_id_path=PackedInt32Array(2022402666, 1478384236) index="0" unique_id=1977148087]
+material_override = SubResource("StandardMaterial3D_ya56d")
+
+[node name="Cath_case" parent="model/Tools/C_1_1x25mm" parent_id_path=PackedInt32Array(2022402666, 1478384236) index="1" unique_id=348845802]
+material_override = SubResource("StandardMaterial3D_hd0uk")
+
+[node name="blue_thingy" parent="model/Tools/C_1_1x25mm" parent_id_path=PackedInt32Array(2022402666, 1478384236) index="2" unique_id=930264951]
+material_override = SubResource("StandardMaterial3D_2sdk3")
+
+[node name="Split" parent="model/Tools/C_1_1x25mm" parent_id_path=PackedInt32Array(2022402666, 1478384236) index="3" unique_id=1382886887]
+material_override = SubResource("StandardMaterial3D_wy034")
+
+[node name="clamp" parent="model/Tools/C_1_1x25mm" parent_id_path=PackedInt32Array(2022402666, 1478384236) index="4" unique_id=50669605]
+material_override = SubResource("StandardMaterial3D_wy034")
+
+[node name="tube" parent="model/Tools/C_1_1x25mm" parent_id_path=PackedInt32Array(2022402666, 1478384236) index="5" unique_id=1901368455]
+material_override = SubResource("StandardMaterial3D_wy034")
+
+[node name="package" parent="model/Tools/C_1_1x25mm" parent_id_path=PackedInt32Array(2022402666, 1478384236) index="6" unique_id=860229205]
+transform = Transform3D(-0.001911372, 0.99999815, 0, -0.99999815, -0.001911372, 0, 0, 0, 1, -0.005651951, 0.21488243, 1.9792467)
+material_override = SubResource("StandardMaterial3D_wy034")
+
+[node name="Package_7x19" parent="model/Tools/N_7x19" parent_id_path=PackedInt32Array(2022402666, 1705096880) index="0" unique_id=1170033649]
+material_override = SubResource("StandardMaterial3D_ykljm")
+
+[node name="Case_7x19" parent="model/Tools/N_7x19" parent_id_path=PackedInt32Array(2022402666, 1705096880) index="1" unique_id=229773301]
+material_override = SubResource("StandardMaterial3D_ykljm")
+
+[node name="Needle_7x19" parent="model/Tools/N_7x19" parent_id_path=PackedInt32Array(2022402666, 1705096880) index="2" unique_id=477249450]
+material_override = SubResource("StandardMaterial3D_ykljm")
+
+[node name="Puncture" parent="model/Tools/IV_tubes/End_Puncture3" parent_id_path=PackedInt32Array(2022402666, 1909443845) index="0" unique_id=848779862]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Puncture_Case" parent="model/Tools/IV_tubes/End_Puncture3" parent_id_path=PackedInt32Array(2022402666, 1909443845) index="1" unique_id=1355608752]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Puncture2" parent="model/Tools/IV_tubes/End_Puncture2" parent_id_path=PackedInt32Array(2022402666, 1672757792) index="0" unique_id=1793904357]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Puncture_Case2" parent="model/Tools/IV_tubes/End_Puncture2" parent_id_path=PackedInt32Array(2022402666, 1672757792) index="1" unique_id=1374131664]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Stopper2" parent="model/Tools/IV_tubes" parent_id_path=PackedInt32Array(2022402666, 1436507983) index="2" unique_id=1950274922]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Stopper3" parent="model/Tools/IV_tubes" parent_id_path=PackedInt32Array(2022402666, 1436507983) index="3" unique_id=1048522616]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Filter" parent="model/Tools/IV_tubes" parent_id_path=PackedInt32Array(2022402666, 1436507983) index="4" unique_id=140420092]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Rocket_lookin_thing" parent="model/Tools/IV_tubes" parent_id_path=PackedInt32Array(2022402666, 1436507983) index="5" unique_id=1187432944]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Brace" parent="model/Tools/IV_tubes" parent_id_path=PackedInt32Array(2022402666, 1436507983) index="6" unique_id=1833263728]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Box_bit" parent="model/Tools/IV_tubes" parent_id_path=PackedInt32Array(2022402666, 1436507983) index="7" unique_id=60758400]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Split2" parent="model/Tools/IV_tubes" parent_id_path=PackedInt32Array(2022402666, 1436507983) index="8" unique_id=1380855345]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Stopper1" parent="model/Tools/IV_tubes" parent_id_path=PackedInt32Array(2022402666, 1436507983) index="9" unique_id=1704968306]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Start_Screw" parent="model/Tools/IV_tubes" parent_id_path=PackedInt32Array(2022402666, 1436507983) index="10" unique_id=1644102570]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="WaterBag" parent="model/Tools/Water_Bag" parent_id_path=PackedInt32Array(2022402666, 448565828) index="0" unique_id=1408342193]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Tube" parent="model/Tools/Syringe" parent_id_path=PackedInt32Array(2022402666, 1571997991) index="0" unique_id=242001324]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Pusher" parent="model/Tools/Syringe" parent_id_path=PackedInt32Array(2022402666, 1571997991) index="1" unique_id=1761212974]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Wristband" parent="model/Tools/Wrist" parent_id_path=PackedInt32Array(2022402666, 2109053770) index="0" unique_id=206667050]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="sticker_package" parent="model/Tools/Sticker_thingy" parent_id_path=PackedInt32Array(2022402666, 1128511724) index="0" unique_id=1916215543]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Blood_Bag_Hang" parent="model/Tools/Blood_Bags" parent_id_path=PackedInt32Array(2022402666, 1945627576) index="0" unique_id=1699818741]
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[node name="Blood_Bag_flat" parent="model/Tools/Blood_Bags" parent_id_path=PackedInt32Array(2022402666, 1945627576) index="1" unique_id=684418220]
+transform = Transform3D(-0.91066957, 0, -0.41313547, 0, 1, 0, 0.41313547, 0, -0.91066957, 0.007675171, -0.09656048, 1.0470165)
+material_override = SubResource("StandardMaterial3D_pxntk")
+
+[editable path="ruang_farmasi_101"]
+[editable path="ruang_farmasi_101/Sketchfab_Scene2"]
+[editable path="Sketchfab_Scene"]
+[editable path="model"]
