@@ -3,10 +3,11 @@
 [ext_resource type="PackedScene" uid="uid://cii32gntrg3pr" path="res://Asset/python/sahizidan/gedung_rs_lt1.glb" id="1_rr05x"]
 [ext_resource type="Material" uid="uid://dwrn2lnu5fwlc" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG.tres" id="2_11ak8"]
 [ext_resource type="PackedScene" uid="uid://bmwnuhgjcqck5" path="res://Asset/python/sahizidan/pintu_bangsal.glb" id="2_bnmac"]
-[ext_resource type="Material" path="res://Asset/Textures/dinding2/Wallpaper001A_1K-JPG.tres" id="3_11ak8"]
 [ext_resource type="PackedScene" uid="uid://cs6mdnv6fe6st" path="res://Asset/python/sahizidan/pintu_keluar.glb" id="3_mo4d8"]
 [ext_resource type="PackedScene" uid="uid://cxc18knqcj50u" path="res://Asset/python/sahizidan/meja_resepsionis.glb" id="4_0u14n"]
 [ext_resource type="PackedScene" uid="uid://cu1m8vi84wygk" path="res://Asset/python/sahizidan/kursi_tunggu.glb" id="4_x0fai"]
+[ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="7_6rmvl"]
+[ext_resource type="PackedScene" uid="uid://clgip4pejcshe" path="res://Asset/python/irfan/Barang/kunci_rs.glb" id="8_cwhmd"]
 
 [node name="BangunanRumahSakit" type="Node3D" unique_id=901351846]
 
@@ -15,11 +16,8 @@
 [node name="gedung_rs_lt1" parent="Struktur" unique_id=1654893635 instance=ExtResource("1_rr05x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.054749012, 0.060960293, -0.050616264)
 
-[node name="Lantai_Lt1" parent="Struktur/gedung_rs_lt1" index="0" unique_id=1418931882]
+[node name="Lantai_Lt1" parent="Struktur/gedung_rs_lt1" index="0" unique_id=1752236051]
 material_override = ExtResource("2_11ak8")
-
-[node name="Dinding_Lt1" parent="Struktur/gedung_rs_lt1" index="1" unique_id=612597571]
-material_override = ExtResource("3_11ak8")
 
 [node name="Pintu_Tangga_Lt1" parent="Struktur" unique_id=452746384 instance=ExtResource("2_bnmac")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.5)
@@ -49,6 +47,21 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.5,
 
 [node name="meja_resepsionis" parent="Furniture" unique_id=1399343275 instance=ExtResource("4_0u14n")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6, 0, 1.25)
+
+[node name="loker_medis" parent="Furniture" unique_id=722310456 instance=ExtResource("7_6rmvl")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 2.6, 0, 0.4)
+
+[node name="loker_medis2" parent="Furniture" unique_id=1794000000 instance=ExtResource("7_6rmvl")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.2, 0, 0.4)
+
+[node name="loker_medis3" parent="Furniture" unique_id=2093074676 instance=ExtResource("7_6rmvl")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.8, 0, 0.4)
+
+[node name="loker_medis4" parent="Furniture" unique_id=1174605075 instance=ExtResource("7_6rmvl")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.4, 0, 0.4)
+
+[node name="kunci_rs" parent="Furniture" unique_id=1423933078 instance=ExtResource("8_cwhmd")]
+transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 3.8, 1.3, 0.4)
 
 [node name="Pencahayaan" type="Node3D" parent="." unique_id=1641910612]
 
