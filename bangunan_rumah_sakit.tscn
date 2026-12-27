@@ -1,9 +1,32 @@
 [gd_scene format=3 uid="uid://b7geirldp4ve7"]
 
+[ext_resource type="PackedScene" uid="uid://cii32gntrg3pr" path="res://Asset/python/sahizidan/gedung_rs_lt1.glb" id="1_rr05x"]
+[ext_resource type="PackedScene" uid="uid://bmwnuhgjcqck5" path="res://Asset/python/sahizidan/pintu_bangsal.glb" id="2_bnmac"]
+[ext_resource type="PackedScene" uid="uid://cs6mdnv6fe6st" path="res://Asset/python/sahizidan/pintu_keluar.glb" id="3_mo4d8"]
+[ext_resource type="PackedScene" uid="uid://cxc18knqcj50u" path="res://Asset/python/sahizidan/meja_resepsionis.glb" id="4_0u14n"]
+
 [node name="BangunanRumahSakit" type="Node3D" unique_id=901351846]
 
 [node name="Struktur" type="Node3D" parent="." unique_id=1855597270]
 
+[node name="gedung_rs_lt1" parent="Struktur" unique_id=1654893635 instance=ExtResource("1_rr05x")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.054749012, 0.060960293, -0.050616264)
+
+[node name="Pintu_Tangga_Lt1" parent="Struktur" unique_id=452746384 instance=ExtResource("2_bnmac")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.5)
+
+[node name="Pintu_RekamMedis_102" parent="Struktur" unique_id=1773351268 instance=ExtResource("2_bnmac")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 0, 3.375)
+
+[node name="Pintu_Farmasi_101" parent="Struktur" unique_id=1232554149 instance=ExtResource("2_bnmac")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 0, 3.375)
+
+[node name="pintu_keluar" parent="Struktur" unique_id=687653761 instance=ExtResource("3_mo4d8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.5)
+
 [node name="Furniture" type="Node3D" parent="." unique_id=494858280]
+
+[node name="meja_resepsionis" parent="Furniture" unique_id=1399343275 instance=ExtResource("4_0u14n")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6, 0, 1.25)
 
 [node name="Pencahayaan" type="Node3D" parent="." unique_id=1641910612]
