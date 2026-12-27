@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dxe468ae6x8hj"
-path="res://.godot/imported/Wallpaper001A_1K-JPG_NormalDX.jpg-1f95da79fd37a386901f8cfb250c0545.ctex"
+path="res://.godot/imported/Wallpaper001A_1K-JPG_NormalDX.jpg-b39f7b95e19bcb9fbf7341ff0fd1c722.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Asset/Textures/dinding2/Wallpaper001A_1K-JPG_NormalDX.jpg"
-dest_files=["res://.godot/imported/Wallpaper001A_1K-JPG_NormalDX.jpg-1f95da79fd37a386901f8cfb250c0545.ctex"]
+source_file="res://Asset/Textures/dinding/Wallpaper001A_1K-JPG_NormalDX.jpg"
+dest_files=["res://.godot/imported/Wallpaper001A_1K-JPG_NormalDX.jpg-b39f7b95e19bcb9fbf7341ff0fd1c722.ctex"]
 
 [params]
 
