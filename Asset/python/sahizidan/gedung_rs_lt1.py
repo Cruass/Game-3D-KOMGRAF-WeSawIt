@@ -7,26 +7,26 @@ bpy.ops.object.select_all(action='SELECT')
 bpy.ops.object.delete(use_global=False)
 
 # ==========================================================
-# 2. PENGATURAN UKURAN (Ubah angka di sini untuk atur lebar!)
+# 2. PENGATURAN UKURAN (Proporsional dengan karakter ~1,75 m)
 # ==========================================================
-TEBAL_DINDING = 0.28
+TEBAL_DINDING = 0.22   # sebelumnya 0.28
 SETENGAH_T    = TEBAL_DINDING / 2.0
 TEBAL_LANTAI  = 0.25
-TINGGI_RUANG  = 3.60
+TINGGI_RUANG  = 2.85   # sebelumnya 3.60 (tetap ada sisa 0,75 m di atas pintu untuk plang nomor)
 
-# Ukuran Lobi Utama & IGD
-LEBAR_LOBI    = 12.0   # Total lebar kiri-kanan (X = -6 .. +6)
-PANJANG_LOBI  = 7.5    # Kedalaman depan-belakang (Y = -7.5 .. 0)
+# Ukuran Lobi Utama & IGD (tetap lebar)
+LEBAR_LOBI    = 12.0
+PANJANG_LOBI  = 7.5
 
-# Ukuran Koridor Lantai 1
-LEBAR_KORIDOR   = 5.0  # Total lebar koridor (X = -2.5 .. +2.5)
-PANJANG_KORIDOR = 7.5  # Panjang koridor (Y = 0 .. +7.5)
+# Ukuran Koridor Lantai 1 (tetap lebar)
+LEBAR_KORIDOR   = 5.0
+PANJANG_KORIDOR = 7.5
 
-# Ukuran Lubang Pintu
-LEBAR_PINTU   = 1.60
-TINGGI_PINTU  = 2.40
-LEBAR_KELUAR  = 2.60   # Pintu keluar ganda RS
-TINGGI_KELUAR = 2.60
+# Ukuran Lubang Pintu (standar pintu asli)
+LEBAR_PINTU   = 1.25   
+TINGGI_PINTU  = 2.10   
+LEBAR_KELUAR  = 2.00   
+TINGGI_KELUAR = 2.20   
 
 # Hitungan batas koordinat otomatis
 LX = LEBAR_LOBI / 2.0
