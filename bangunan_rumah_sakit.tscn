@@ -43,3 +43,5 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 3.5,
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.6, 0, 1.25)
 
 [node name="Pencahayaan" type="Node3D" parent="." unique_id=1641910612]
+
+[editable path="Struktur/gedung_rs_lt1"]
