@@ -1,0 +1,18 @@
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dwrn2lnu5fwlc"]
+
+[ext_resource type="Texture2D" uid="uid://c4v7ukfxfs5gw" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG_NormalDX.jpg" id="1_36lb7"]
+[ext_resource type="Texture2D" uid="uid://b1gbock0vofty" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG_Displacement.jpg" id="Displacement"]
+[ext_resource type="Texture2D" uid="uid://bk16ryv50eh7r" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG_NormalGL.jpg" id="NormalGL"]
+[ext_resource type="Texture2D" uid="uid://dovm23v220h0n" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG_Roughness.jpg" id="Roughness"]
+
+[resource]
+albedo_texture = ExtResource("1_36lb7")
+roughness_texture = ExtResource("Roughness")
+roughness_texture_channel = 4
+normal_enabled = true
+normal_texture = ExtResource("NormalGL")
+heightmap_enabled = true
+heightmap_scale = 1.0
+heightmap_texture = ExtResource("Displacement")
+uv1_scale = Vector3(5, 5, 5)
+uv1_triplanar = true
