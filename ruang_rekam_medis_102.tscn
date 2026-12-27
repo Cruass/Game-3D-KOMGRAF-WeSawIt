@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://dqkf2dbyr1tls"]
+
+[ext_resource type="PackedScene" uid="uid://c5mifb8dpujgt" path="res://Asset/python/sahizidan/ruang_rekam_medis_102.glb" id="1_d0p3t"]
+[ext_resource type="PackedScene" uid="uid://b14csvnslcr1o" path="res://Asset/external/wheelchair_01/wheelchair_01_1k.gltf" id="2_abv64"]
+[ext_resource type="Material" uid="uid://dwrn2lnu5fwlc" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG.tres" id="2_dh52x"]
+[ext_resource type="Material" uid="uid://do5evkikq68bs" path="res://Asset/Textures/dinding/Wallpaper001A_1K-JPG.tres" id="3_b00xi"]
+[ext_resource type="PackedScene" uid="uid://d31fw433uckyt" path="res://Asset/Jam_Tua 1k.gltf/vintage_grandfather_clock_01_1k.gltf" id="5_vmkmv"]
+[ext_resource type="Texture2D" uid="uid://gaha1xji25g5" path="res://Asset/Jam_Tua 1k.gltf/textures/vintage_grandfather_clock_01_diff_1k.jpg" id="6_dte83"]
+[ext_resource type="PackedScene" uid="uid://guvpkpu2lqmj" path="res://Asset/external/dining_chair_02/dining_chair_02_1k.gltf" id="7_oxx5t"]
+[ext_resource type="PackedScene" uid="uid://cyiunwyc0dtlp" path="res://Asset/external/shelf_01/Shelf_01_1k.gltf" id="8_8hj8w"]
+[ext_resource type="PackedScene" uid="uid://crdvxwdsudsmv" path="res://Asset/external/metal_office_desk/metal_office_desk_1k.gltf" id="9_kb3rb"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_yymj2"]
+albedo_texture = ExtResource("6_dte83")
+
+[node name="RuangRekamMedis102" type="Node3D" unique_id=1165141102]
+
+[node name="ruang_rekam_medis_102" parent="." unique_id=799655043 instance=ExtResource("1_d0p3t")]
+
+[node name="wheelchair_01_1k" parent="ruang_rekam_medis_102" unique_id=457417811 instance=ExtResource("2_abv64")]
+transform = Transform3D(0.81915206, 0, -0.57357645, 0, 1, 0, 0.57357645, 0, 0.81915206, 9.2, 0, 3)
+
+[node name="Lantai_RekamMedis" parent="ruang_rekam_medis_102" index="1" unique_id=97964657]
+material_override = ExtResource("2_dh52x")
+
+[node name="Dinding_RekamMedis" parent="ruang_rekam_medis_102" index="2" unique_id=1194541986]
+material_override = ExtResource("3_b00xi")
+
+[node name="vintage_grandfather_clock_01_1k" parent="ruang_rekam_medis_102" unique_id=1566218880 instance=ExtResource("5_vmkmv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10, 0, -7)
+
+[node name="vintage_grandfather_clock_01_Body" parent="ruang_rekam_medis_102/vintage_grandfather_clock_01_1k" index="0" unique_id=414965300]
+material_override = SubResource("StandardMaterial3D_yymj2")
+
+[node name="dining_chair_02_1k" parent="ruang_rekam_medis_102" unique_id=1997046062 instance=ExtResource("7_oxx5t")]
+transform = Transform3D(-0.90630776, 0, 0.42261833, 0, 1, 0, -0.42261833, 0, -0.90630776, 11.3, 0, 6.2)
+
+[node name="Shelf_01_1k" parent="ruang_rekam_medis_102" unique_id=96445628 instance=ExtResource("8_8hj8w")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 9.75, 0, -3.53)
+
+[node name="Shelf_01_1k2" parent="ruang_rekam_medis_102" unique_id=81184466 instance=ExtResource("8_8hj8w")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 9.75, 0, -2.51)
+
+[node name="Shelf_01_1k3" parent="ruang_rekam_medis_102" unique_id=222441744 instance=ExtResource("8_8hj8w")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 9.75, 0, -1.49)
+
+[node name="Shelf_01_1k4" parent="ruang_rekam_medis_102" unique_id=76010479 instance=ExtResource("8_8hj8w")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 9.75, 0, -0.47)
+
+[node name="Shelf_01_1k5" parent="ruang_rekam_medis_102" unique_id=562336490 instance=ExtResource("8_8hj8w")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.76, 0, -3.53)
+
+[node name="Shelf_01_1k6" parent="ruang_rekam_medis_102" unique_id=550003698 instance=ExtResource("8_8hj8w")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.76, 0, -2.51)
+
+[node name="Shelf_01_1k7" parent="ruang_rekam_medis_102" unique_id=1736545286 instance=ExtResource("8_8hj8w")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.76, 0, -1.49)
+
+[node name="Shelf_01_1k8" parent="ruang_rekam_medis_102" unique_id=1694976292 instance=ExtResource("8_8hj8w")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 9.76, 0, -0.47)
+
+[node name="metal_office_desk_1k" parent="ruang_rekam_medis_102" unique_id=1886901422 instance=ExtResource("9_kb3rb")]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 11.2, 0, 5.4)
+
+[editable path="ruang_rekam_medis_102"]
+[editable path="ruang_rekam_medis_102/vintage_grandfather_clock_01_1k"]
