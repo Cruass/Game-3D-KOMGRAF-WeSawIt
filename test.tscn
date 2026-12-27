@@ -3,6 +3,7 @@
 [ext_resource type="PackedScene" uid="uid://b511cwb4omvik" path="res://Asset/kuntilanak_merah_scary/scene.gltf" id="1_6uqi0"]
 [ext_resource type="PackedScene" uid="uid://bilc8bd4mx47m" path="res://Asset/old_flashlight_2.0/scene.gltf" id="2_ppyta"]
 [ext_resource type="PackedScene" uid="uid://ctibr00ed0i61" path="res://Asset/pocong_scary/scene.gltf" id="3_ykrsh"]
+[ext_resource type="PackedScene" uid="uid://cii32gntrg3pr" path="res://Asset/python/sahizidan/gedung_rs_lt1.glb" id="4_ppyta"]
 
 [node name="Node3D" type="Node3D" unique_id=1065672666]
 
@@ -14,3 +15,5 @@ transform = Transform3D(0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, -0.3309949, 0, 1.
 
 [node name="Sketchfab_Scene3" parent="." unique_id=2114039289 instance=ExtResource("3_ykrsh")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9639759, 0.8968543, 0.5250511)
+
+[node name="gedung_rs_lt1" parent="." unique_id=1656290000 instance=ExtResource("4_ppyta")]
