@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://pmina6iu2mnd"
-path="res://.godot/imported/Plaster002.png-6cf265288bba9144c58625f442e31e09.ctex"
+uid="uid://dxe468ae6x8hj"
+path="res://.godot/imported/Wallpaper001A_1K-JPG_NormalDX.jpg-1f95da79fd37a386901f8cfb250c0545.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Asset/Textures/dinding/Plaster002.png"
-dest_files=["res://.godot/imported/Plaster002.png-6cf265288bba9144c58625f442e31e09.ctex"]
+source_file="res://Asset/Textures/dinding2/Wallpaper001A_1K-JPG_NormalDX.jpg"
+dest_files=["res://.godot/imported/Wallpaper001A_1K-JPG_NormalDX.jpg-1f95da79fd37a386901f8cfb250c0545.ctex"]
 
 [params]
 

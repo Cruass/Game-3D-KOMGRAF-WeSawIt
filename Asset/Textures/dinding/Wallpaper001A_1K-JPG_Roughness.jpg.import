@@ -2,8 +2,8 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bbd4tfigjnquv"
-path.s3tc="res://.godot/imported/Plaster002_1K-JPG_Color.jpg-3b115580a1d58b09f301862d2a51eff3.s3tc.ctex"
+uid="uid://bsqwf0o4m53un"
+path.s3tc="res://.godot/imported/Wallpaper001A_1K-JPG_Roughness.jpg-8942fc9dfc71ddc439a4f443402a245d.s3tc.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc"],
 "vram_texture": true
@@ -11,8 +11,8 @@ metadata={
 
 [deps]
 
-source_file="res://Asset/Textures/dinding/Plaster002_1K-JPG_Color.jpg"
-dest_files=["res://.godot/imported/Plaster002_1K-JPG_Color.jpg-3b115580a1d58b09f301862d2a51eff3.s3tc.ctex"]
+source_file="res://Asset/Textures/dinding2/Wallpaper001A_1K-JPG_Roughness.jpg"
+dest_files=["res://.godot/imported/Wallpaper001A_1K-JPG_Roughness.jpg-8942fc9dfc71ddc439a4f443402a245d.s3tc.ctex"]
 
 [params]
 

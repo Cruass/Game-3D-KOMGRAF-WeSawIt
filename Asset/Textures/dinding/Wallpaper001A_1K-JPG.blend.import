@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://b2edki548dnv2"
-path="res://.godot/imported/Plaster002_1K-JPG.blend-d6b8611e450cfe4afc421fab7a1cf840.scn"
+uid="uid://cjxrtijadlylo"
+path="res://.godot/imported/Wallpaper001A_1K-JPG.blend-54d0f11257f507d0a1a891346b9a7d32.scn"
 
 [deps]
 
-source_file="res://Asset/Textures/dinding/Plaster002_1K-JPG.blend"
-dest_files=["res://.godot/imported/Plaster002_1K-JPG.blend-d6b8611e450cfe4afc421fab7a1cf840.scn"]
+source_file="res://Asset/Textures/dinding2/Wallpaper001A_1K-JPG.blend"
+dest_files=["res://.godot/imported/Wallpaper001A_1K-JPG.blend-54d0f11257f507d0a1a891346b9a7d32.scn"]
 
 [params]
 

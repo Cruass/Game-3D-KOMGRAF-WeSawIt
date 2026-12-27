@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://b7geirldp4ve7"]
 
 [ext_resource type="PackedScene" uid="uid://cii32gntrg3pr" path="res://Asset/python/sahizidan/gedung_rs_lt1.glb" id="1_rr05x"]
+[ext_resource type="Material" uid="uid://dwrn2lnu5fwlc" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG.tres" id="2_11ak8"]
 [ext_resource type="PackedScene" uid="uid://bmwnuhgjcqck5" path="res://Asset/python/sahizidan/pintu_bangsal.glb" id="2_bnmac"]
+[ext_resource type="Material" path="res://Asset/Textures/dinding2/Wallpaper001A_1K-JPG.tres" id="3_11ak8"]
 [ext_resource type="PackedScene" uid="uid://cs6mdnv6fe6st" path="res://Asset/python/sahizidan/pintu_keluar.glb" id="3_mo4d8"]
 [ext_resource type="PackedScene" uid="uid://cxc18knqcj50u" path="res://Asset/python/sahizidan/meja_resepsionis.glb" id="4_0u14n"]
 [ext_resource type="PackedScene" uid="uid://cu1m8vi84wygk" path="res://Asset/python/sahizidan/kursi_tunggu.glb" id="4_x0fai"]
@@ -12,6 +14,12 @@
 
 [node name="gedung_rs_lt1" parent="Struktur" unique_id=1654893635 instance=ExtResource("1_rr05x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.054749012, 0.060960293, -0.050616264)
+
+[node name="Lantai_Lt1" parent="Struktur/gedung_rs_lt1" index="0" unique_id=1418931882]
+material_override = ExtResource("2_11ak8")
+
+[node name="Dinding_Lt1" parent="Struktur/gedung_rs_lt1" index="1" unique_id=612597571]
+material_override = ExtResource("3_11ak8")
 
 [node name="Pintu_Tangga_Lt1" parent="Struktur" unique_id=452746384 instance=ExtResource("2_bnmac")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.5)
