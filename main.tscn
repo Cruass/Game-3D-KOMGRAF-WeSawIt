@@ -10,6 +10,7 @@
 [ext_resource type="PackedScene" uid="uid://b7geirldp4ve7" path="res://bangunan_rumah_sakit.tscn" id="8_5vw27"]
 [ext_resource type="PackedScene" uid="uid://dqkf2dbyr1tls" path="res://ruang_rekam_medis_102.tscn" id="9_kek77"]
 [ext_resource type="PackedScene" uid="uid://c28wkc8kqmcv3" path="res://farmasi.tscn" id="10_4c57u"]
+[ext_resource type="PackedScene" uid="uid://dkua5twfu2sum" path="res://player.tscn" id="11_efxa6"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ryps3"]
 resource_name = "Material_1"
@@ -405,3 +406,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.019852638, 1.9073486e-06, -
 
 [node name="Node3D" parent="BangunanRumahSakit" unique_id=1740434061 instance=ExtResource("10_4c57u")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.2115006, -0.01591301, -0.43323064)
+
+[node name="CharacterBody3D" parent="." unique_id=1929475748 instance=ExtResource("11_efxa6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.001369, 0.06096053, 2.3345141)

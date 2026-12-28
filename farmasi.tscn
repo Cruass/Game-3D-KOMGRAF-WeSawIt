@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://cu1m8vi84wygk" path="res://Asset/python/sahizidan/kursi_tunggu.glb" id="3_loyq0"]
 [ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="4_gqct3"]
 [ext_resource type="PackedScene" uid="uid://cpra07l7w1hj7" path="res://Asset/external/desk-lamp/source/Tischlampe.fbx" id="6_dn3jg"]
+[ext_resource type="Script" uid="uid://khktdmha7qk6" path="res://Script/LokerInteraktif.cs" id="6_vidoq"]
 [ext_resource type="PackedScene" uid="uid://bq31hf2t5gifx" path="res://Asset/external/easy_to_order_oxycodone_online/scene.gltf" id="7_tbg4l"]
 [ext_resource type="PackedScene" uid="uid://bfj3uo3108eo4" path="res://Asset/external/enamel_mugs_pack/scene.gltf" id="8_qdjsj"]
 [ext_resource type="PackedScene" uid="uid://chq0cg2ff6hii" path="res://Asset/external/game_ready_water_cooler__brochure_stand/scene.gltf" id="9_qna2m"]
@@ -30,6 +31,7 @@
 [ext_resource type="PackedScene" uid="uid://clgip4pejcshe" path="res://Asset/python/irfan/Barang/kunci_rs.glb" id="27_7gs5v"]
 [ext_resource type="PackedScene" uid="uid://cheicttan1vjn" path="res://Asset/python/irfan/Barang/troli_medis.glb" id="28_p3p3v"]
 [ext_resource type="PackedScene" uid="uid://bs38i3fjg5lk6" path="res://Asset/external/hanging_picture_frame_02/hanging_picture_frame_02_1k.gltf" id="30_5c2jj"]
+[ext_resource type="Script" uid="uid://kb4r0xs13trc" path="res://Script/KunciInteraktif.cs" id="30_vidoq"]
 [ext_resource type="PackedScene" uid="uid://crdvxwdsudsmv" path="res://Asset/external/metal_office_desk/metal_office_desk_1k.gltf" id="31_kuoif"]
 [ext_resource type="PackedScene" uid="uid://p7jox6j0qnig" path="res://Asset/external/classic_laptop/classic_laptop_1k.gltf" id="32_vidoq"]
 [ext_resource type="PackedScene" uid="uid://d31fw433uckyt" path="res://Asset/Jam_Tua 1k.gltf/vintage_grandfather_clock_01_1k.gltf" id="33_yoqqi"]
@@ -2363,6 +2365,12 @@ _surfaces = [{
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_yb761")
 
+[sub_resource type="BoxShape3D" id="BoxShape3D_71t0d"]
+size = Vector3(0.8277092, 2.5493164, 3.0921478)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_4ovk3"]
+size = Vector3(2.4833984, 1.9178467, 0.101867676)
+
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qsbl7"]
 resource_name = "dbl_Keyboard_001"
 vertex_color_use_as_albedo = true
@@ -3461,24 +3469,30 @@ albedo_texture = ExtResource("17_f8j2i")
 [node name="ruang_farmasi_101" parent="." unique_id=363961884 instance=ExtResource("1_2t0l1")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.2102716, 0, 0.43206382)
 
-[node name="Lantai_Farmasi_101" parent="ruang_farmasi_101" index="0" unique_id=2011623028]
+[node name="Lantai_Farmasi_101" parent="ruang_farmasi_101" index="0" unique_id=587627951]
 material_override = ExtResource("2_ubfyg")
 
 [node name="kursi_tunggu2" parent="ruang_farmasi_101/Lantai_Farmasi_101" index="1" unique_id=1479452195 instance=ExtResource("3_loyq0")]
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -11.119946, 0, 3.0207684)
 
-[node name="Dinding_Farmasi_101" parent="ruang_farmasi_101" index="1" unique_id=1550386323]
+[node name="Dinding_Farmasi_101" parent="ruang_farmasi_101" index="1" unique_id=920519673]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.004723549, 2.3841858e-07, 0.016030788)
 material_override = ExtResource("3_fqha7")
 
 [node name="loker_medis" parent="ruang_farmasi_101" unique_id=273804548 instance=ExtResource("4_gqct3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.550618, 0, 7.0881653)
 
-[node name="Pintu_Loker" parent="ruang_farmasi_101/loker_medis" index="1" unique_id=1666654590]
+[node name="Pintu_Loker" parent="ruang_farmasi_101/loker_medis" index="1" unique_id=1850358664]
 transform = Transform3D(0.99869144, 0, 0.051140755, 0, 1, 0, -0.051140755, 0, 0.99869144, -0.26000023, 0, -0.26200008)
+
+[node name="StaticBody3D" parent="ruang_farmasi_101/loker_medis/Pintu_Loker" index="0" unique_id=1206524295]
+script = ExtResource("6_vidoq")
 
 [node name="loker_medis3" parent="ruang_farmasi_101" unique_id=665851184 instance=ExtResource("4_gqct3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.633976, -2.3841858e-07, 7.092333)
+
+[node name="StaticBody3D" parent="ruang_farmasi_101/loker_medis3/Pintu_Loker" parent_id_path=PackedInt32Array(665851184, 1850358664) index="0" unique_id=1206524295]
+script = ExtResource("6_vidoq")
 
 [node name="3d-model" type="Node3D" parent="ruang_farmasi_101" unique_id=352059534]
 transform = Transform3D(0.0100117, 0, 0.9999499, 0, 1, 0, -0.9999499, 0, 0.0100117, -7.8849306, 0, -1.3554795)
@@ -3669,6 +3683,20 @@ mesh = SubResource("ArrayMesh_6vkev")
 transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0.8128, 0.8684617)
 mesh = SubResource("ArrayMesh_44lfl")
 
+[node name="StaticBody3D" type="StaticBody3D" parent="ruang_farmasi_101/3d-model/Group_009" unique_id=1738704126]
+
+[node name="CollisionShape3D3" type="CollisionShape3D" parent="ruang_farmasi_101/3d-model/Group_009/StaticBody3D" unique_id=497790481]
+transform = Transform3D(-0.034973335, 0, 0.9993758, 0.9993758, 0, 0.034973335, 0, 1, 0, -0.2726938, 0.8966999, -0.8128)
+shape = SubResource("BoxShape3D_71t0d")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="ruang_farmasi_101/3d-model/Group_009/StaticBody3D" unique_id=1061571253]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, -0.8720708, 1.0826025, -0.038141787)
+shape = SubResource("BoxShape3D_71t0d")
+
+[node name="CollisionShape3D2" type="CollisionShape3D" parent="ruang_farmasi_101/3d-model/Group_009/StaticBody3D" unique_id=109696884]
+transform = Transform3D(1, 0, 0, 0, 0, -1, 0, 1, 0, 0.019688725, 0.8627796, -0.35387665)
+shape = SubResource("BoxShape3D_4ovk3")
+
 [node name="Keyboard_002" type="MeshInstance3D" parent="ruang_farmasi_101/3d-model" unique_id=1107986814]
 transform = Transform3D(-0.7071067, -0.70710677, 0, 0, 5.9604645e-08, 0.99999994, -0.70710677, 0.70710677, 5.9604645e-08, -0.39025137, 0.7223881, -0.66845065)
 mesh = SubResource("ArrayMesh_5bllp")
@@ -3753,16 +3781,16 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.58420515, 0.7039263, 1.621
 [node name="Sketchfab_Scene" parent="." unique_id=1391842898 instance=ExtResource("9_qna2m")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.117056, 0.075060874, -2.355102)
 
-[node name="Object_4" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/SM_Gazete_Standi_0" parent_id_path=PackedInt32Array(1391842898, 620961537) index="0" unique_id=1346390954]
+[node name="Object_4" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/SM_Gazete_Standi_0" parent_id_path=PackedInt32Array(1391842898, 815047825) index="0" unique_id=1483583464]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1394515, -3.8012257, 0.7383947)
 
-[node name="cardboard_box_01_1k" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/SM_Gazete_Standi_0" parent_id_path=PackedInt32Array(1391842898, 620961537) index="1" unique_id=260040360 instance=ExtResource("10_3x5jv")]
+[node name="cardboard_box_01_1k" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/SM_Gazete_Standi_0" parent_id_path=PackedInt32Array(1391842898, 815047825) index="1" unique_id=260040360 instance=ExtResource("10_3x5jv")]
 transform = Transform3D(1, 0, 0, 0, 0.21754298, -0.97605073, 0, 0.97605073, 0.21754298, -4.165749, -4.0101933, 0.301244)
 
-[node name="SM_Su_Sebili_1" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(1391842898, 1523036892) index="1" unique_id=120555860]
+[node name="SM_Su_Sebili_1" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode" parent_id_path=PackedInt32Array(1391842898, 629282627) index="1" unique_id=966928734]
 transform = Transform3D(-1.2522938, 0, -0.05027802, 0, 1.2533027, 0, 0.05027802, 0, -1.2522938, -0.70358753, 1.1895976, 2.3026128)
 
-[node name="Object_6" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/SM_Su_Sebili_1" index="0" unique_id=774742253]
+[node name="Object_6" parent="Sketchfab_Scene/Sketchfab_model/root/GLTF_SceneRootNode/SM_Su_Sebili_1" index="0" unique_id=497019995]
 transform = Transform3D(1, 0, -3.7252903e-09, 0, 1, 0, 3.7252903e-09, 0, 1, 0, -0.081974804, 0)
 
 [node name="model" parent="." unique_id=2022402666 instance=ExtResource("10_h5l0o")]
@@ -4035,22 +4063,22 @@ material_override = SubResource("StandardMaterial3D_jxsl3")
 material_override = SubResource("StandardMaterial3D_jxsl3")
 
 [node name="Sketchfab_Scene2" parent="." unique_id=336047170 instance=ExtResource("13_loyq0")]
-transform = Transform3D(0.0007871494, 0, -0.009968972, 0, 0.01, 0, 0.009968972, 0, 0.0007871494, -4.4272, 0.041262865, -3.494028)
+transform = Transform3D(0.0007871494, 0, -0.009968972, 0, 0.01, 0, 0.009968972, 0, 0.0007871494, -4.4272, 0.041262865, -3.7286513)
 
 [node name="Medicinal Cabinet" parent="." unique_id=1645997240 instance=ExtResource("14_4ao0f")]
 transform = Transform3D(0.0016934986, 0, -0.7999982, 0, 0.8, 0, 0.7999982, 0, 0.0016934986, -4.7159195, 4.7771722e-05, -6.5139055)
 
-[node name="Cabinet_Body" parent="Medicinal Cabinet" index="0" unique_id=190552206]
+[node name="Cabinet_Body" parent="Medicinal Cabinet" index="0" unique_id=804791120]
 material_override = SubResource("StandardMaterial3D_4o85o")
 
-[node name="Cabinet_Doors" parent="Medicinal Cabinet" index="1" unique_id=1065332054]
+[node name="Cabinet_Doors" parent="Medicinal Cabinet" index="1" unique_id=1383456721]
 material_override = SubResource("StandardMaterial3D_rht5q")
 
-[node name="Medicinal_Props_020" parent="Medicinal Cabinet" index="2" unique_id=1206832615]
+[node name="Medicinal_Props_020" parent="Medicinal Cabinet" index="2" unique_id=36089299]
 material_override = SubResource("StandardMaterial3D_om1qy")
 
 [node name="RainbowSeriesBooks" parent="." unique_id=790656397 instance=ExtResource("18_qoh7u")]
-transform = Transform3D(0.012492587, 0, -0.49984393, 0, 0.5, 0, 0.49984393, 0, 0.012492587, -4.6847143, 0.8951456, -3.4630768)
+transform = Transform3D(0.012492587, 0, -0.49984393, 0, 0.5, 0, 0.49984393, 0, 0.012492587, -4.6847143, 0.8951456, -3.6977)
 
 [node name="Shelf_01_1k" parent="." unique_id=1277084454 instance=ExtResource("19_57xeg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.376951, 1.1920929e-07, -6.9281816)
@@ -4097,8 +4125,14 @@ transform = Transform3D(0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, -8.559422, 0.3742
 [node name="loker_medis" parent="." unique_id=203919310 instance=ExtResource("4_gqct3")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -10.921906, 0, -6.1124682)
 
+[node name="StaticBody3D" parent="loker_medis/Pintu_Loker" parent_id_path=PackedInt32Array(203919310, 1850358664) index="0" unique_id=1206524295]
+script = ExtResource("6_vidoq")
+
 [node name="kunci_rs" parent="." unique_id=1382113315 instance=ExtResource("27_7gs5v")]
 transform = Transform3D(0.85946, 0, 0.511203, 0, 1, 0, -0.511203, 0, 0.85946, -10.932913, 0.644847, -6.1121497)
+
+[node name="StaticBody3D" parent="kunci_rs/Kunci_RS" parent_id_path=PackedInt32Array(1382113315, 1829890116) index="0" unique_id=1434322721]
+script = ExtResource("30_vidoq")
 
 [node name="troli_medis" parent="." unique_id=1569289516 instance=ExtResource("28_p3p3v")]
 transform = Transform3D(-0.38353935, 0, -0.92352456, 0, 1, 0, 0.92352456, 0, -0.38353935, -6.8673806, 1.3411045e-07, -2.3051488)
@@ -4109,16 +4143,16 @@ transform = Transform3D(0.9243304, 0, 0.38159308, 0, 1, 0, -0.38159308, 0, 0.924
 [node name="RainbowSeriesBooks2" parent="." unique_id=1200129062 instance=ExtResource("18_qoh7u")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.971771, 0.44000006, 3.3946419)
 
-[node name="RainbowSeries_Books_1" parent="RainbowSeriesBooks2" index="0" unique_id=1621807934]
+[node name="RainbowSeries_Books_1" parent="RainbowSeriesBooks2" index="0" unique_id=1415053579]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -2.5274072, 0.00034862757, 0.054795504)
 
-[node name="RainbowSeries_Books_2" parent="RainbowSeriesBooks2" index="1" unique_id=606307014]
+[node name="RainbowSeries_Books_2" parent="RainbowSeriesBooks2" index="1" unique_id=1436663564]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 0.52434444, 0.0007843673, 1.8226595)
 
-[node name="RainbowSeries_Books_3" parent="RainbowSeriesBooks2" index="2" unique_id=1046582852]
+[node name="RainbowSeries_Books_3" parent="RainbowSeriesBooks2" index="2" unique_id=581209632]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, 0.8851199, 0.00024798512, -0.004532337)
 
-[node name="RainbowSeries_Books_4" parent="RainbowSeriesBooks2" index="3" unique_id=252551164]
+[node name="RainbowSeries_Books_4" parent="RainbowSeriesBooks2" index="3" unique_id=1019012761]
 transform = Transform3D(100, 0, 0, 0, -1.1920929e-05, 99.99999, 0, -99.99999, -1.1920929e-05, -0.17697906, 0.0012759864, 0.70647144)
 
 [node name="hanging_picture_frame_02_1k" parent="." unique_id=2006455500 instance=ExtResource("30_5c2jj")]
@@ -4130,26 +4164,50 @@ transform = Transform3D(-0.01187259, 0, -0.99992955, 0, 1, 0, 0.99992955, 0, -0.
 [node name="loker_medis2" parent="." unique_id=1786853245 instance=ExtResource("4_gqct3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -4.8637733, -1.1920929e-07, 7.526252)
 
+[node name="StaticBody3D" parent="loker_medis2/Pintu_Loker" parent_id_path=PackedInt32Array(1786853245, 1850358664) index="0" unique_id=1206524295]
+script = ExtResource("6_vidoq")
+
 [node name="loker_medis3" parent="." unique_id=252867652 instance=ExtResource("4_gqct3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.0523067, -2.3841858e-07, 7.591509)
+
+[node name="StaticBody3D" parent="loker_medis3/Pintu_Loker" parent_id_path=PackedInt32Array(252867652, 1850358664) index="0" unique_id=1206524295]
+script = ExtResource("6_vidoq")
 
 [node name="loker_medis4" parent="." unique_id=1296627481 instance=ExtResource("4_gqct3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.5288796, -1.1920929e-07, 7.5854864)
 
+[node name="StaticBody3D" parent="loker_medis4/Pintu_Loker" parent_id_path=PackedInt32Array(1296627481, 1850358664) index="0" unique_id=1206524295]
+script = ExtResource("6_vidoq")
+
 [node name="loker_medis5" parent="." unique_id=207848336 instance=ExtResource("4_gqct3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.53092, -3.5762787e-07, 7.6488886)
+
+[node name="StaticBody3D" parent="loker_medis5/Pintu_Loker" parent_id_path=PackedInt32Array(207848336, 1850358664) index="0" unique_id=1206524295]
+script = ExtResource("6_vidoq")
 
 [node name="loker_medis6" parent="." unique_id=77369288 instance=ExtResource("4_gqct3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.054348, -4.7683716e-07, 7.654911)
 
+[node name="StaticBody3D" parent="loker_medis6/Pintu_Loker" parent_id_path=PackedInt32Array(77369288, 1850358664) index="0" unique_id=1206524295]
+script = ExtResource("6_vidoq")
+
 [node name="loker_medis7" parent="." unique_id=1525829956 instance=ExtResource("4_gqct3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.799057, -7.1525574e-07, 7.718313)
+
+[node name="StaticBody3D" parent="loker_medis7/Pintu_Loker" parent_id_path=PackedInt32Array(1525829956, 1850358664) index="0" unique_id=1206524295]
+script = ExtResource("6_vidoq")
 
 [node name="loker_medis8" parent="." unique_id=959877973 instance=ExtResource("4_gqct3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.6122375, -3.5762787e-07, 7.589654)
 
+[node name="StaticBody3D" parent="loker_medis8/Pintu_Loker" parent_id_path=PackedInt32Array(959877973, 1850358664) index="0" unique_id=1206524295]
+script = ExtResource("6_vidoq")
+
 [node name="loker_medis9" parent="." unique_id=1181742260 instance=ExtResource("4_gqct3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.614279, -5.9604645e-07, 7.653056)
+
+[node name="StaticBody3D" parent="loker_medis9/Pintu_Loker" parent_id_path=PackedInt32Array(1181742260, 1850358664) index="0" unique_id=1206524295]
+script = ExtResource("6_vidoq")
 
 [node name="Shelf_01_1k5" parent="." unique_id=1142338764 instance=ExtResource("19_57xeg")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -9.283992, 2.3841858e-07, -6.892984)
@@ -4231,12 +4289,23 @@ transform = Transform3D(-0.9993408, 0, 0.0363038, 0, 1, 0, -0.0363038, 0, -0.999
 
 [editable path="ruang_farmasi_101"]
 [editable path="ruang_farmasi_101/loker_medis"]
+[editable path="ruang_farmasi_101/loker_medis3"]
 [editable path="ruang_farmasi_101/Sketchfab_Scene2"]
 [editable path="Sketchfab_Scene"]
 [editable path="model"]
 [editable path="Medical_Kit"]
 [editable path="Medicinal Cabinet"]
 [editable path="gallinera_table_4k"]
+[editable path="loker_medis"]
+[editable path="kunci_rs"]
 [editable path="troli_medis2"]
 [editable path="RainbowSeriesBooks2"]
 [editable path="hanging_picture_frame_02_1k"]
+[editable path="loker_medis2"]
+[editable path="loker_medis3"]
+[editable path="loker_medis4"]
+[editable path="loker_medis5"]
+[editable path="loker_medis6"]
+[editable path="loker_medis7"]
+[editable path="loker_medis8"]
+[editable path="loker_medis9"]

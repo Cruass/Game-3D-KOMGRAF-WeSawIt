@@ -1,0 +1,60 @@
+[gd_scene format=3 uid="uid://dkua5twfu2sum"]
+
+[ext_resource type="Script" uid="uid://cfeievrcb3be8" path="res://Script/Player.cs" id="1_4flbx"]
+[ext_resource type="Script" uid="uid://b7btppcxfp7ox" path="res://Script/InteraksiPemain.cs" id="2_onrkg"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_71t0d"]
+radius = 0.35
+height = 1.7
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=1929475748]
+script = ExtResource("1_4flbx")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1865986611]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.85, 0)
+shape = SubResource("CapsuleShape3D_71t0d")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1850438195]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.55, 0)
+
+[node name="RayCast3D" type="RayCast3D" parent="Camera3D" unique_id=1861299405 node_paths=PackedStringArray("LabelPetunjuk", "LabelDaftarKunci")]
+target_position = Vector3(0, 0, -2.5)
+script = ExtResource("2_onrkg")
+LabelPetunjuk = NodePath("../../HUD/LabelPetunjuk")
+LabelDaftarKunci = NodePath("../../HUD/LabelDaftarKunci")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1760771526]
+
+[node name="ColorRect" type="ColorRect" parent="HUD" unique_id=529174231]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -3.0
+offset_top = -3.0
+offset_right = 3.0
+offset_bottom = 3.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+mouse_filter = 2
+
+[node name="LabelPetunjuk" type="Label" parent="HUD" unique_id=1447000171]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = 26.5
+offset_right = 20.0
+offset_bottom = 49.5
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+
+[node name="LabelDaftarKunci" type="Label" parent="HUD" unique_id=1901196521]
+offset_right = 40.0
+offset_bottom = 23.0
