@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://5njirel1bdnn"]
+
+[ext_resource type="PackedScene" uid="uid://jor6p4mei168" path="res://Asset/external/stairs/scene.gltf" id="1_bjtp6"]
+
+[node name="Node3D" type="Node3D" unique_id=1672050195]
+
+[node name="Sketchfab_Scene" parent="." unique_id=1829357652 instance=ExtResource("1_bjtp6")]
+transform = Transform3D(0.01, 0, 0, 0, 0.01, 0, 0, 0, 0.01, -11.8594265, 0, -8.050232)

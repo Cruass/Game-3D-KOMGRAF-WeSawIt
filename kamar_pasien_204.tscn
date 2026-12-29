@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Asset/python/rayhan/kamar_pasien_204.glb" id="1_glb"]
+[ext_resource type="Material" uid="uid://dwrn2lnu5fwlc" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG.tres" id="2_lantai"]
+[ext_resource type="Material" uid="uid://do5evkikq68bs" path="res://Asset/Textures/dinding/Wallpaper001A_1K-JPG.tres" id="3_dinding"]
+
+[node name="KamarPasien204" type="Node3D"]
+
+[node name="kamar_pasien_204" parent="." instance=ExtResource("1_glb")]
+
+[node name="Lantai_Kamar204" parent="kamar_pasien_204" index="0"]
+material_override = ExtResource("2_lantai")
+
+[node name="Dinding_Kamar204" parent="kamar_pasien_204" index="1"]
+material_override = ExtResource("3_dinding")
+
+[editable path="kamar_pasien_204"]
+
