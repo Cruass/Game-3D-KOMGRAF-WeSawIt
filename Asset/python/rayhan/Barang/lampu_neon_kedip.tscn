@@ -1,0 +1,16 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://Script/LampuNeonKedip.cs" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://dwoa8dhgah7u6" path="res://Asset/python/rayhan/Barang/lampu_neon_plafon.glb" id="2_glb"]
+
+[node name="LampuNeonKedip" type="Node3D"]
+script = ExtResource("1_script")
+
+[node name="lampu_neon_plafon" parent="." instance=ExtResource("2_glb")]
+
+[node name="OmniLight3D" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
+light_color = Color(0.8235294, 0.96862745, 0.91764706, 1)
+light_energy = 1.1
+omni_range = 7.0
+

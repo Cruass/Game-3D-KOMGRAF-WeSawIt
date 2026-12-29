@@ -12,6 +12,8 @@
 [ext_resource type="PackedScene" uid="uid://c28wkc8kqmcv3" path="res://farmasi.tscn" id="10_4c57u"]
 [ext_resource type="PackedScene" uid="uid://1fxk2h0aqfk0" path="res://lobi_lantai_2.tscn" id="11_efxa6"]
 [ext_resource type="PackedScene" uid="uid://dkua5twfu2sum" path="res://player.tscn" id="12_player"]
+[ext_resource type="PackedScene" uid="uid://5njirel1bdnn" path="res://tangga.tscn" id="13_w48qg"]
+[ext_resource type="PackedScene" path="res://Asset/python/rayhan/Barang/lampu_neon_kedip.tscn" id="14_vivmo"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ryps3"]
 resource_name = "Material_1"
@@ -432,3 +434,9 @@ environment = SubResource("Environment_1udf5")
 
 [node name="CharacterBody3D" parent="." unique_id=1929475748 instance=ExtResource("12_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.001369, 0.06096053, 2.3345141)
+
+[node name="Node3D" parent="." unique_id=1672050195 instance=ExtResource("13_w48qg")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.696932, -0.13474774, -1.493496)
+
+[node name="LampuNeonKedip" parent="." unique_id=1678028153 instance=ExtResource("14_vivmo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.23974, 2.7300093, -6.5534563)

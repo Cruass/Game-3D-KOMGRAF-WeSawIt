@@ -6,6 +6,7 @@
 [ext_resource type="PackedScene" path="res://kamar_pasien_204.tscn" id="4_resp6"]
 [ext_resource type="PackedScene" uid="uid://cmm432upbu4mv" path="res://Asset/python/rayhan/Barang/tiang_infus.glb" id="5_0bv74"]
 [ext_resource type="PackedScene" uid="uid://dwoa8dhgah7u6" path="res://Asset/python/rayhan/Barang/lampu_neon_plafon.glb" id="6_resp6"]
+[ext_resource type="PackedScene" path="res://Asset/python/rayhan/Barang/lampu_neon_kedip.tscn" id="7_resp6"]
 
 [node name="Node3D" type="Node3D" unique_id=138724084]
 
@@ -27,3 +28,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.08915138, 2.6859534, 4.6727
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.2, 0)
 light_color = Color(0.8235294, 0.96862745, 0.91764706, 1)
 omni_range = 7.0
+
+[node name="LampuNeonKedip" parent="." unique_id=1014556083 instance=ExtResource("7_resp6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5756632, 7.2, -0.5451781)
