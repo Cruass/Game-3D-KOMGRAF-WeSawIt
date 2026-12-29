@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://boglqs5w78h8u" path="res://Asset/pocong_scary/textures/Material.001_normal.png" id="7_2cqfq"]
 [ext_resource type="PackedScene" uid="uid://b7geirldp4ve7" path="res://bangunan_rumah_sakit.tscn" id="8_5vw27"]
 [ext_resource type="PackedScene" uid="uid://dqkf2dbyr1tls" path="res://ruang_rekam_medis_102.tscn" id="9_kek77"]
-[ext_resource type="PackedScene" uid="uid://c28wkc8kqmcv3" path="res://farmasi.tscn" id="10_4c57u"]
+[ext_resource type="PackedScene" uid="uid://c28wkc8kqmcv3" path="res://ruang_farmasi_101.tscn" id="10_4c57u"]
 [ext_resource type="PackedScene" uid="uid://1fxk2h0aqfk0" path="res://lobi_lantai_2.tscn" id="11_efxa6"]
 [ext_resource type="PackedScene" uid="uid://dkua5twfu2sum" path="res://player.tscn" id="12_player"]
 

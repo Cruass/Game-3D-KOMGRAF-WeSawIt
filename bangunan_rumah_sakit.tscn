@@ -8,6 +8,8 @@
 [ext_resource type="PackedScene" uid="uid://cu1m8vi84wygk" path="res://Asset/python/sahizidan/kursi_tunggu.glb" id="4_x0fai"]
 [ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="7_6rmvl"]
 [ext_resource type="PackedScene" uid="uid://clgip4pejcshe" path="res://Asset/python/irfan/Barang/kunci_rs.glb" id="8_cwhmd"]
+[ext_resource type="PackedScene" uid="uid://c7h8pi48fcq7e" path="res://Asset/python/irfan/Barang/panel_keypad.glb" id="9_mqssc"]
+[ext_resource type="PackedScene" uid="uid://c7lebpjj6qvca" path="res://Asset/python/irfan/Barang/gembok_teralis.glb" id="10_8862m"]
 
 [node name="BangunanRumahSakit" type="Node3D" unique_id=901351846]
 
@@ -16,7 +18,7 @@
 [node name="gedung_rs_lt1" parent="Struktur" unique_id=1654893635 instance=ExtResource("1_rr05x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.054749012, 0.060960293, -0.050616264)
 
-[node name="Lantai_Lt1" parent="Struktur/gedung_rs_lt1" index="0" unique_id=1752236051]
+[node name="Lantai_Lt1" parent="Struktur/gedung_rs_lt1" index="0" unique_id=1799562935]
 material_override = ExtResource("2_11ak8")
 
 [node name="Pintu_Tangga_Lt1" parent="Struktur" unique_id=452746384 instance=ExtResource("2_bnmac")]
@@ -64,5 +66,11 @@ transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, 4.4,
 transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 3.8, 1.3, 0.4)
 
 [node name="Pencahayaan" type="Node3D" parent="." unique_id=1641910612]
+
+[node name="panel_keypad" parent="." unique_id=52069839 instance=ExtResource("9_mqssc")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.52651, 1.6042454, 7.3489633)
+
+[node name="gembok_teralis" parent="." unique_id=1041239224 instance=ExtResource("10_8862m")]
+transform = Transform3D(1.360669, 0, 0, 0, 1, 0, 0, 0, 1, -0.06535262, 0.0655849, 7.324406)
 
 [editable path="Struktur/gedung_rs_lt1"]

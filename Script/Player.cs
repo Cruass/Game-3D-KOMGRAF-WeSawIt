@@ -4,6 +4,7 @@ public partial class Player : CharacterBody3D
 {
 	[Export] public float KecepatanJalan = 4.0f;
 	[Export] public float SensitivitasMouse = 0.002f;
+	[Export] public SpotLight3D Senter;
 
 	private Camera3D _kamera;
 	private float _gravitasi = ProjectSettings.GetSetting("physics/3d/default_gravity").AsSingle();
@@ -13,6 +14,12 @@ public partial class Player : CharacterBody3D
 		// Ambil node Camera3D dan kunci kursor mouse di tengah layar
 		_kamera = GetNode<Camera3D>("Camera3D");
 		Input.MouseMode = Input.MouseModeEnum.Captured;
+
+		// Jika Senter belum diisi di Inspector, cari otomatis di dalam Camera3D
+		if (Senter == null)
+		{
+			Senter = GetNodeOrNull<SpotLight3D>("Camera3D/Senter");
+		}
 	}
 
 	public override void _UnhandledInput(InputEvent @event)
@@ -28,6 +35,15 @@ public partial class Player : CharacterBody3D
 			Vector3 rotasiKamera = _kamera.Rotation;
 			rotasiKamera.X = Mathf.Clamp(rotasiKamera.X, Mathf.DegToRad(-80f), Mathf.DegToRad(80f));
 			_kamera.Rotation = rotasiKamera;
+		}
+
+		// Tekan F untuk menyalakan atau mematikan senter
+		if (@event is InputEventKey tombol && tombol.Pressed && !tombol.Echo && tombol.Keycode == Key.F)
+		{
+			if (Senter != null)
+			{
+				Senter.Visible = !Senter.Visible;
+			}
 		}
 
 		// Tekan ESC untuk melepas atau mengunci kembali kursor mouse

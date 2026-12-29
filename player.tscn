@@ -23,6 +23,13 @@ script = ExtResource("2_onrkg")
 LabelPetunjuk = NodePath("../../HUD/LabelPetunjuk")
 LabelDaftarKunci = NodePath("../../HUD/LabelDaftarKunci")
 
+[node name="Senter" type="SpotLight3D" parent="Camera3D" unique_id=1064033715]
+visible = false
+light_energy = 3.0
+shadow_enabled = true
+spot_range = 15.0
+spot_angle = 30.0
+
 [node name="HUD" type="CanvasLayer" parent="." unique_id=1760771526]
 
 [node name="ColorRect" type="ColorRect" parent="HUD" unique_id=529174231]

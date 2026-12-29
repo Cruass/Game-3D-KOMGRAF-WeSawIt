@@ -7,6 +7,7 @@
 [ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="4_gqct3"]
 [ext_resource type="PackedScene" uid="uid://cpra07l7w1hj7" path="res://Asset/external/desk-lamp/source/Tischlampe.fbx" id="6_dn3jg"]
 [ext_resource type="Script" uid="uid://khktdmha7qk6" path="res://Script/LokerInteraktif.cs" id="6_vidoq"]
+[ext_resource type="PackedScene" uid="uid://bpim24il47rb8" path="res://Asset/python/sahizidan/rak_obat.glb" id="7_e0vbi"]
 [ext_resource type="PackedScene" uid="uid://bq31hf2t5gifx" path="res://Asset/external/easy_to_order_oxycodone_online/scene.gltf" id="7_tbg4l"]
 [ext_resource type="PackedScene" uid="uid://bfj3uo3108eo4" path="res://Asset/external/enamel_mugs_pack/scene.gltf" id="8_qdjsj"]
 [ext_resource type="PackedScene" uid="uid://chq0cg2ff6hii" path="res://Asset/external/game_ready_water_cooler__brochure_stand/scene.gltf" id="9_qna2m"]
@@ -3493,6 +3494,9 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.633976, -2.3841858e-07, 7.
 
 [node name="StaticBody3D" parent="ruang_farmasi_101/loker_medis3/Pintu_Loker" parent_id_path=PackedInt32Array(665851184, 1850358664) index="0" unique_id=1206524295]
 script = ExtResource("6_vidoq")
+
+[node name="rak_obat" parent="ruang_farmasi_101/loker_medis3/Pintu_Loker" parent_id_path=PackedInt32Array(665851184, 1850358664) index="1" unique_id=1088765404 instance=ExtResource("7_e0vbi")]
+transform = Transform3D(-4.3711385e-08, 0, -0.99999994, 0, 1, 0, 0.99999994, 0, -4.3711385e-08, 1.5396895, 1.1920929e-07, -12.299837)
 
 [node name="3d-model" type="Node3D" parent="ruang_farmasi_101" unique_id=352059534]
 transform = Transform3D(0.0100117, 0, 0.9999499, 0, 1, 0, -0.9999499, 0, 0.0100117, -7.8849306, 0, -1.3554795)
