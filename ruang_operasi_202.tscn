@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://Asset/python/rayhan/ruang_operasi_202.glb" id="1_glb"]
+[ext_resource type="Material" uid="uid://dwrn2lnu5fwlc" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG.tres" id="2_lantai"]
+[ext_resource type="Material" uid="uid://do5evkikq68bs" path="res://Asset/Textures/dinding/Wallpaper001A_1K-JPG.tres" id="3_dinding"]
+
+[node name="RuangOperasi202" type="Node3D"]
+
+[node name="ruang_operasi_202" parent="." instance=ExtResource("1_glb")]
+
+[node name="Lantai_Operasi202" parent="ruang_operasi_202" index="0"]
+material_override = ExtResource("2_lantai")
+
+[node name="Dinding_Operasi202" parent="ruang_operasi_202" index="1"]
+material_override = ExtResource("3_dinding")
+
+[editable path="ruang_operasi_202"]
+
