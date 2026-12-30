@@ -1,18 +1,27 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://c8n5tnjkdor51"]
 
-[ext_resource type="PackedScene" path="res://Asset/python/rayhan/ruang_operasi_202.glb" id="1_glb"]
+[ext_resource type="PackedScene" uid="uid://dp6e0p4que430" path="res://Asset/python/rayhan/ruang_operasi_202.glb" id="1_glb"]
 [ext_resource type="Material" uid="uid://dwrn2lnu5fwlc" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG.tres" id="2_lantai"]
 [ext_resource type="Material" uid="uid://do5evkikq68bs" path="res://Asset/Textures/dinding/Wallpaper001A_1K-JPG.tres" id="3_dinding"]
+[ext_resource type="PackedScene" uid="uid://bpim24il47rb8" path="res://Asset/python/sahizidan/rak_obat.glb" id="4_yx8iv"]
 
-[node name="RuangOperasi202" type="Node3D"]
+[node name="RuangOperasi202" type="Node3D" unique_id=1436597971]
 
-[node name="ruang_operasi_202" parent="." instance=ExtResource("1_glb")]
+[node name="ruang_operasi_202" parent="." unique_id=1715498547 instance=ExtResource("1_glb")]
 
-[node name="Lantai_Operasi202" parent="ruang_operasi_202" index="0"]
+[node name="Lantai_Operasi202" parent="ruang_operasi_202" index="0" unique_id=256491397]
 material_override = ExtResource("2_lantai")
 
-[node name="Dinding_Operasi202" parent="ruang_operasi_202" index="1"]
+[node name="Dinding_Operasi202" parent="ruang_operasi_202" index="1" unique_id=1406653597]
 material_override = ExtResource("3_dinding")
 
-[editable path="ruang_operasi_202"]
+[node name="rak_obat" parent="." unique_id=1763451594 instance=ExtResource("4_yx8iv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8.5, 0, -7.1)
 
+[node name="rak_obat3" parent="." unique_id=1778259730 instance=ExtResource("4_yx8iv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.5, 0, 7.1)
+
+[node name="rak_obat2" parent="." unique_id=1243399913 instance=ExtResource("4_yx8iv")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.5, 0, -7.1)
+
+[editable path="ruang_operasi_202"]

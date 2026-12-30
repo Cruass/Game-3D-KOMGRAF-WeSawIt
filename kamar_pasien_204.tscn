@@ -1,18 +1,41 @@
-[gd_scene format=3]
+[gd_scene format=3 uid="uid://3qkalhumt81x"]
 
-[ext_resource type="PackedScene" path="res://Asset/python/rayhan/kamar_pasien_204.glb" id="1_glb"]
+[ext_resource type="PackedScene" uid="uid://cswx7d6r35w7d" path="res://Asset/python/rayhan/kamar_pasien_204.glb" id="1_glb"]
 [ext_resource type="Material" uid="uid://dwrn2lnu5fwlc" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG.tres" id="2_lantai"]
 [ext_resource type="Material" uid="uid://do5evkikq68bs" path="res://Asset/Textures/dinding/Wallpaper001A_1K-JPG.tres" id="3_dinding"]
+[ext_resource type="PackedScene" uid="uid://cd6vi57psugpr" path="res://Asset/python/sahizidan/ranjang_pasien.glb" id="4_8f6mc"]
+[ext_resource type="PackedScene" uid="uid://cmm432upbu4mv" path="res://Asset/python/rayhan/Barang/tiang_infus.glb" id="5_sa06j"]
+[ext_resource type="PackedScene" uid="uid://cheicttan1vjn" path="res://Asset/python/irfan/Barang/troli_medis.glb" id="6_i3uph"]
+[ext_resource type="PackedScene" uid="uid://guvpkpu2lqmj" path="res://Asset/external/dining_chair_02/dining_chair_02_1k.gltf" id="7_qnsgh"]
+[ext_resource type="PackedScene" uid="uid://b14csvnslcr1o" path="res://Asset/external/wheelchair_01/wheelchair_01_1k.gltf" id="8_8ex2g"]
+[ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="9_ekkhl"]
 
-[node name="KamarPasien204" type="Node3D"]
+[node name="KamarPasien204" type="Node3D" unique_id=2059149835]
 
-[node name="kamar_pasien_204" parent="." instance=ExtResource("1_glb")]
+[node name="kamar_pasien_204" parent="." unique_id=588601788 instance=ExtResource("1_glb")]
 
-[node name="Lantai_Kamar204" parent="kamar_pasien_204" index="0"]
+[node name="Lantai_Kamar204" parent="kamar_pasien_204" index="0" unique_id=1471786177]
 material_override = ExtResource("2_lantai")
 
-[node name="Dinding_Kamar204" parent="kamar_pasien_204" index="1"]
+[node name="Dinding_Kamar204" parent="kamar_pasien_204" index="1" unique_id=1265458280]
 material_override = ExtResource("3_dinding")
 
-[editable path="kamar_pasien_204"]
+[node name="ranjang_pasien" parent="." unique_id=152424275 instance=ExtResource("4_8f6mc")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.2, 0, 11.5)
 
+[node name="tiang_infus" parent="." unique_id=817144155 instance=ExtResource("5_sa06j")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.9, 0, 10.6)
+
+[node name="troli_medis" parent="." unique_id=1020589387 instance=ExtResource("6_i3uph")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 1.9, 0, 12.6)
+
+[node name="dining_chair_02_1k" parent="." unique_id=397076841 instance=ExtResource("7_qnsgh")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -1.8, 0, 11.5)
+
+[node name="wheelchair_01_1k" parent="." unique_id=1385149523 instance=ExtResource("8_8ex2g")]
+transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70710677, -1.8, 0, 9.5)
+
+[node name="loker_medis" parent="." unique_id=887223464 instance=ExtResource("9_ekkhl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 13)
+
+[editable path="kamar_pasien_204"]
