@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" uid="uid://bmwnuhgjcqck5" path="res://Asset/python/sahizidan/pintu_bangsal.glb" id="2_bnmac"]
 [ext_resource type="PackedScene" uid="uid://cs6mdnv6fe6st" path="res://Asset/python/sahizidan/pintu_keluar.glb" id="3_mo4d8"]
 [ext_resource type="PackedScene" uid="uid://cxc18knqcj50u" path="res://Asset/python/sahizidan/meja_resepsionis.glb" id="4_0u14n"]
+[ext_resource type="Script" uid="uid://ctshsg2a41k87" path="res://Script/PintuDanGembok.cs" id="4_8862m"]
 [ext_resource type="PackedScene" uid="uid://cu1m8vi84wygk" path="res://Asset/python/sahizidan/kursi_tunggu.glb" id="4_x0fai"]
 [ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="7_6rmvl"]
 [ext_resource type="PackedScene" uid="uid://clgip4pejcshe" path="res://Asset/python/irfan/Barang/kunci_rs.glb" id="8_cwhmd"]
@@ -18,17 +19,31 @@
 [node name="gedung_rs_lt1" parent="Struktur" unique_id=1654893635 instance=ExtResource("1_rr05x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.054749012, 0.060960293, -0.050616264)
 
-[node name="Lantai_Lt1" parent="Struktur/gedung_rs_lt1" index="0" unique_id=1799562935]
+[node name="Lantai_Lt1" parent="Struktur/gedung_rs_lt1" index="0" unique_id=1752236051]
 material_override = ExtResource("2_11ak8")
 
 [node name="Pintu_Tangga_Lt1" parent="Struktur" unique_id=452746384 instance=ExtResource("2_bnmac")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.5)
 
+[node name="StaticBody3D" parent="Struktur/Pintu_Tangga_Lt1/Daun_Pintu" parent_id_path=PackedInt32Array(452746384, 1071544107) index="1" unique_id=455582578]
+script = ExtResource("4_8862m")
+ButuhKunci = false
+
 [node name="Pintu_RekamMedis_102" parent="Struktur" unique_id=1773351268 instance=ExtResource("2_bnmac")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 0, 3.375)
 
+[node name="StaticBody3D" parent="Struktur/Pintu_RekamMedis_102/Daun_Pintu" parent_id_path=PackedInt32Array(1773351268, 1071544107) index="1" unique_id=455582578]
+script = ExtResource("4_8862m")
+ButuhKunci = false
+NamaObjek = "Pintu Rekam Medis 102"
+
 [node name="Pintu_Farmasi_101" parent="Struktur" unique_id=1232554149 instance=ExtResource("2_bnmac")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 0, 3.375)
+
+[node name="StaticBody3D" parent="Struktur/Pintu_Farmasi_101/Daun_Pintu" parent_id_path=PackedInt32Array(1232554149, 1071544107) index="1" unique_id=455582578]
+script = ExtResource("4_8862m")
+ButuhKunci = false
+NamaObjek = "Pintu Farmasi 101"
 
 [node name="pintu_keluar" parent="Struktur" unique_id=687653761 instance=ExtResource("3_mo4d8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.5)
@@ -74,3 +89,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.52651, 1.6042454, 7.348963
 transform = Transform3D(1.360669, 0, 0, 0, 1, 0, 0, 0, 1, -0.06535262, 0.0655849, 7.324406)
 
 [editable path="Struktur/gedung_rs_lt1"]
+[editable path="Struktur/Pintu_Tangga_Lt1"]
+[editable path="Struktur/Pintu_RekamMedis_102"]
+[editable path="Struktur/Pintu_Farmasi_101"]
