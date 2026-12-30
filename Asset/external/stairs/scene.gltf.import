@@ -39,7 +39,130 @@ import_script/path=""
 materials/extract=0
 materials/extract_format=0
 materials/extract_path=""
-_subresources={}
+_subresources={
+"nodes": {
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box006/Box006__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box007/Box007__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box008/Box008__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box009/Box009__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box010/Box010__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box011/Box011__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box012/Box012__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box013/Box013__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box014/Box014__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box015/Box015__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box016/Box016__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box017/Box017__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box018/Box018__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box019/Box019__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box020/Box020__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box021/Box021__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box022/Box022__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box023/Box023__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box024/Box024__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box025/Box025__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box026/Box026__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box027/Box027__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box028/Box028__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box029/Box029__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box030/Box030__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box031/Box031__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box032/Box032__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box033/Box033__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box034/Box034__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box035/Box035__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box036/Box036__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box037/Box037__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box038/Box038__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box039/Box039__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box040/Box040__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box041/Box041__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box042/Box042__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Box043/Box043__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Plane001/Plane001__0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/02c509470bee4594b19d865140de342b_fbx/RootNode/Plane002/Plane002__0": {
+"generate/physics": true
+}
+}
+}
 gltf/naming_version=2
 gltf/embedded_image_handling=1
 gltf/texture_map_mode=1

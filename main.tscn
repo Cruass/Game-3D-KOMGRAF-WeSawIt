@@ -436,7 +436,10 @@ environment = SubResource("Environment_1udf5")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.001369, 0.06096053, 2.3345141)
 
 [node name="Node3D" parent="." unique_id=1672050195 instance=ExtResource("13_w48qg")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 10.696932, -0.13474774, -1.493496)
+transform = Transform3D(0.99999845, 0, -0.0017453283, 0, 1, 0, 0.0017453283, 0, 0.99999845, 10.696932, -0.16966891, 5.171669)
 
 [node name="LampuNeonKedip" parent="." unique_id=1678028153 instance=ExtResource("14_vivmo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.23974, 2.7300093, -6.5534563)
+
+[editable path="Node3D"]
+[editable path="Node3D/Sketchfab_Scene"]

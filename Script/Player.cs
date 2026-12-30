@@ -3,6 +3,7 @@ using Godot;
 public partial class Player : CharacterBody3D
 {
 	[Export] public float KecepatanJalan = 4.0f;
+	[Export] public float KekuatanLoncat = 4.5f;
 	[Export] public float SensitivitasMouse = 0.002f;
 	[Export] public SpotLight3D Senter;
 
@@ -64,6 +65,11 @@ public partial class Player : CharacterBody3D
 		if (!IsOnFloor())
 		{
 			kecepatan.Y -= _gravitasi * (float)delta;
+		}
+		else if (Input.IsKeyPressed(Key.Space))
+		{
+			// Loncat saat tombol Spasi ditekan dan player sedang di lantai
+			kecepatan.Y = KekuatanLoncat;
 		}
 
 		// Baca input tombol WASD
