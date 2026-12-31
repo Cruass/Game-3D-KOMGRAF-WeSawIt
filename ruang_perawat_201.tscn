@@ -28,6 +28,7 @@
 [ext_resource type="Texture2D" uid="uid://d4gvbj2cs04m8" path="res://Asset/external/rainbow-series/textures/RainbowSeries_BaseColor.png" id="27_b6sru"]
 [ext_resource type="PackedScene" uid="uid://guvpkpu2lqmj" path="res://Asset/external/dining_chair_02/dining_chair_02_1k.gltf" id="28_b6sru"]
 [ext_resource type="Texture2D" uid="uid://dhoijbry4kllw" path="res://Asset/external/rainbow-series/textures/RainbowSeries_GL_Normal.png" id="28_dlk0e"]
+[ext_resource type="Script" uid="uid://kb4r0xs13trc" path="res://Script/KunciInteraktif.cs" id="29_dlk0e"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u2v4b"]
 resource_name = "M_Esya_Seti_40"
@@ -352,121 +353,6 @@ _surfaces = [{
 }]
 blend_shape_mode = 0
 shadow_mesh = SubResource("ArrayMesh_k32xi")
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8uav5"]
-resource_name = "Mat_Loker_Badan"
-cull_mode = 2
-albedo_color = Color(0.72202736, 0.7611122, 0.7483791, 1)
-metallic = 0.4
-roughness = 0.55
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_vki5w"]
-_surfaces = [{
-"aabb": AABB(-0.275, 0, -0.25, 0.5500001, 1.8500003, 0.5),
-"format": 34896613377,
-"index_count": 252,
-"index_data": PackedByteArray("DgAPABAADgARAA8AEgAQAA8AEQASAA8AEwAOABAAEQAOABMAEgAUABAAEwAQABQAEQAVABIAEQATABUAFQAUABIAFQATABQAFgAXABgAFgAZABcAGgAYABcAGQAaABcAGwAWABgAGQAWABsAGgAcABgAGwAYABwAGQAdABoAGQAbAB0AHQAcABoAHQAbABwAAAABAAIAAwACAAEAAwAEAAIABQADAAEAAAAFAAEABgAEAAMABQAGAAMABwACAAQABgAHAAQABQAHAAYABwAAAAIABQAAAAcACAAAAAcAAAAIAAkACAAHAAoAAAAJAAsABwAAAAsACAAMAAkACAAKAAwADAALAAkACgAHAA0ACgANAAwABwALAA0ADAANAAsAHgAfACAAHgAhAB8AIgAgAB8AIQAiAB8AIwAeACAAIQAeACMAIgAkACAAIwAgACQAIQAlACIAIQAjACUAJQAkACIAJQAjACQAJgAnACgAJgApACcAKgAoACcAKQAqACcAKwAmACgAKQAmACsAKgAsACgAKwAoACwAKQAtACoAKQArAC0ALQAsACoALQArACwALgAvADAALgAxAC8AMgAwAC8AMQAyAC8AMwAuADAAMQAuADMAMgA0ADAAMwAwADQAMQA1ADIAMQAzADUANQA0ADIANQAzADQA"),
-"lods": [0.9583059, PackedByteArray("AAABAAIAAwACAAEAAwAEAAIABQADAAEAAAAFAAEABgAEAAMABQAGAAMABwACAAQABgAHAAQABQAHAAYABwAAAAIABQAAAAcACAAAAAcAAAAIAAkACAAHAAoAAAAJAAsABwAAAAsACAAMAAkACAAKAAwADAALAAkACgAHAA0ACgANAAwABwALAA0ADAANAAsA")],
-"name": "Mat_Loker_Badan",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 54,
-"vertex_data": PackedByteArray("AAAAAP//AAAAAP//ovAAAAAA/////wAA/////6LwAAD///////8AAAAAAACi8AAA//8AAKLwAAD//wAA//8AAAAAAAAAAAAAAAAmBAAAAAD//wAAAAAAAAAAJgT//wAA//8mBAAAAAD//yYE//8AAAAAAAD//wAAAAD+/wAAAAAAAP7///8AAAAAAAAAAAAA9g3+/wAAAAD2DQAA//8AAPYN/v///wAA9g0AAAAAAAAI8gAA//8AAAjy//8AAAAACPL/////AAAI8gAAAAAAAP////8AAAAA//8AAP//AAD///////8AAP//AAAAAAAAAADY+///AAAAAP7/AAAAAAAA/v///wAAAADY+wAAAAD///7/AAAAAP//2Pv//wAA///+////AAD//9j7AAAAAPYNEFTB9QAA9g2FV3oUAAD2DYVXwfUAAPYNEFR6FAAACPKFV3oUAAAI8hBUwfUAAAjyhVfB9QAACPIQVHoUAAD2DdupwfUAAPYNUK16FAAA9g1QrcH1AAD2DdupehQAAAjyUK16FAAACPLbqcH1AAAI8lCtwfUAAAjy26l6FAAA")
-}]
-blend_shape_mode = 0
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_1so3k"]
-resource_name = "loker_medis_Cube_001"
-_surfaces = [{
-"aabb": AABB(-0.275, 0, -0.25, 0.5500001, 1.8500003, 0.5),
-"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/+//5////9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//f/+f/z//n/9//1//P/+fAAD/n/8//18AAP+fAAD/n/8//x//f/9f/z//X/9//x//P/8f/3//X/9//5//f//f/z//3/9//5//P/9f/7//n/9//5//v/9f/3//n/9//9//P//f/3//n/8//1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8//1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8//1////9f/z//X/8//18AAP9f/z//H/8//1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8//1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8//1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
-"format": 34896613399,
-"index_count": 252,
-"index_data": PackedByteArray("KgArACwAKgAtACsALgAvADAALgAxAC8AMgAzADQAMgA1ADMANgA3ADgANgA5ADcAOgA7ADwAOgA9ADsAPgA/AEAAPgBBAD8AQgBDAEQAQgBFAEMARgBHAEgARgBJAEcASgBLAEwASgBNAEsATgBPAFAATgBRAE8AUgBTAFQAUgBVAFMAVgBXAFgAVgBZAFcAAAABAAIAAAADAAEABwAIAAkABwAKAAgACwAMAA0ACwAOAAwAEgATABQAEgAVABMAGAAZABoAGAAbABkAHgAfACAAHgAhAB8AWgAFAAYAWgAEAAUAIgAjACQAIgAlACMADwAQABEADwBbABAAXAAWABcAXABdABYAHABeAB0AHABfAF4AJgAnACgAJgApACcAYABhAGIAYABjAGEAZABlAGYAZABnAGUAaABpAGoAaABrAGkAbABtAG4AbABvAG0AcABxAHIAcABzAHEAdAB1AHYAdAB3AHUAeAB5AHoAeAB7AHkAfAB9AH4AfAB/AH0AgACBAIIAgACDAIEAhACFAIYAhACHAIUAiACJAIoAiACLAIkAjACNAI4AjACPAI0AkACRAJIAkACTAJEAlACVAJYAlACXAJUAmACZAJoAmACbAJkAnACdAJ4AnACfAJ0AoAChAKIAoACjAKEApAClAKYApACnAKUA"),
-"lods": [0.9583059, PackedByteArray("AAABAAIAAAADAAEAAAAEAAUAAAAFAAYABwAIAAkABwAKAAgACwAMAA0ACwAOAAwADwAOABAADwAQABEAEgATABQAEgAVABMAEgAVABYAEgAWABcAGAAZABoAGAAbABkAHAAbABkAHAAZAB0AHgAfACAAHgAhAB8AIgAjACQAIgAlACMAJgAnACgAJgApACcA")],
-"material": SubResource("StandardMaterial3D_8uav5"),
-"name": "Mat_Loker_Badan",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 168,
-"vertex_data": PackedByteArray("AAAAAP//VNUAAP//ovBU1QAA/////1TVAAAAAKLwVNUAAAAAAABU1QAAJgQAAFTVAAAmBP//VNUAAAAAovD///////+i8P//AAD//6Lw/////wAAovD/////AACi8FTV////////VNX/////ovBU1f//AAD//1TV//8AAAAAVNX//yYE//9U1f//JgQAAFTV//8AAP///78AAP//////v/////////+/AAAAAP///78AACYE////v///JgT///+/AAAAAKLw/7///wAA////v///AACi8P+/AAAAAP///78AAAAAAAD/v///AAAAAP+//////6Lw//8AAP///////wAA//+i8P////////////8AAAAAAAD/////JgQAAP//AAAmBAAA/////wAAAAD/////JgQAAP//AAAmBP////8AACYEAAD/////JgT/////AAAAAP//VNUAAP7/AABU1QAA/v///1TVAAAAAAAAVNUAAAAAAAD///YN/v8AAP//AAD+/wAA///2DQAAAAD///YNAAAAAFTV9g3+////VNX2Df7/AABU1fYNAAD//1TV9g0AAP///78AAP7/////v/YN/v////+/AAAAAP///78AAAAAAAD/v/YNAAD///+/9g0AAAAA/78AAAAA////v/YN/v8AAP//AAD+//////8AAP7/AAD///YN/v//////CPIAAP//VNUI8v//AABU1Qjy/////1TVCPIAAAAAVNUI8gAAAAD///////8AAP//CPL//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78I8v//////v/////////+/CPIAAP///78I8gAAAAD/v///AAD///+///8AAAAA/78I8gAA////v/////8AAP//CPL///////8I8v//AAD/////////////AAAAAP//VNX//wAA//9U1f//AAD///+/AAAAAP///7///wAA////vwAAAAD///+/AADY+///VNUAAP7/AABU1QAA/v///1TVAADY+wAAVNUAANj7AAD//////v8AAP//AAD+/wAA/////9j7AAD/////2PsAAFTV///+////VNX///7/AABU1f//2Pv//1TV///Y+////78AAP7/////v////v////+/AADY+////78AANj7AAD/v///2Pv///+////Y+wAA/78AANj7////v////v8AAP//AAD+//////8AAP7/AAD//////v//////9g0QVMH1VNX2DYVXehRU1fYNhVfB9VTV9g0QVHoUVNX2DRBUehT//wjyhVd6FP//9g2FV3oU//8I8hBUehT//wjyEFR6FFTVCPKFV8H1VNUI8oVXehRU1QjyEFTB9VTVCPIQVMH1/7/2DYVXwfX/vwjyhVfB9f+/9g0QVMH1/7/2DRBUehT/vwjyEFTB9f+/CPIQVHoU/7/2DRBUwfX/vwjyhVd6FP//9g2FV8H1///2DYVXehT//wjyhVfB9f//9g3bqcH1VNX2DVCtehRU1fYNUK3B9VTV9g3bqXoUVNX2DdupehT//wjyUK16FP//9g1QrXoU//8I8tupehT//wjy26l6FFTVCPJQrcH1VNUI8lCtehRU1Qjy26nB9VTVCPLbqcH1/7/2DVCtwfX/vwjyUK3B9f+/9g3bqcH1/7/2DdupehT/vwjy26nB9f+/CPLbqXoU/7/2DdupwfX/vwjyUK16FP//9g1QrcH1///2DVCtehT//wjyUK3B9f//VNVU1VTVVNVU1VTVVNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoqqiqqKqoqqiqqKqoq////////////////////////////////AAD/fwAA/38AAP9/AAD/fwAA/38AAP9//3//v/9//7//f/+//3//v/+//7//v/+//7//v/+//7//f/+//3//v/9//7//f/+/VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/VNVU1aoqqir//////////wAA/38AAP9/VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
-}]
-blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_vki5w")
-
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_4d1fx"]
-data = PackedVector3Array(-0.27499998, 0, 0.25, -0.27499998, 1.85, -0.25, -0.27499998, 1.85, 0.25, -0.27499998, 0, 0.25, -0.27499998, 0, -0.25, -0.27499998, 1.85, -0.25, -0.27499998, 0, -0.25, -0.24499999, 1.85, -0.25, -0.27499998, 1.85, -0.25, -0.27499998, 0, -0.25, -0.24499999, 0, -0.25, -0.24499999, 1.85, -0.25, -0.24499999, 0, -0.25, -0.24499999, 1.85, 0.25, -0.24499999, 1.85, -0.25, -0.24499999, 0, -0.25, -0.24499999, 0, 0.25, -0.24499999, 1.85, 0.25, -0.24499999, 0, 0.25, -0.27499998, 1.85, 0.25, -0.24499999, 1.85, 0.25, -0.24499999, 0, 0.25, -0.27499998, 0, 0.25, -0.27499998, 1.85, 0.25, -0.27499998, 0, -0.25, -0.24499999, 0, 0.25, -0.24499999, 0, -0.25, -0.27499998, 0, -0.25, -0.27499998, 0, 0.25, -0.24499999, 0, 0.25, -0.24499999, 1.85, -0.25, -0.27499998, 1.85, 0.25, -0.27499998, 1.85, -0.25, -0.24499999, 1.85, -0.25, -0.24499999, 1.85, 0.25, -0.27499998, 1.85, 0.25, 0.245, 0, 0.25, 0.245, 1.8500003, -0.25, 0.245, 1.8500003, 0.25, 0.245, 0, 0.25, 0.245, 0, -0.25, 0.245, 1.8500003, -0.25, 0.245, 0, -0.25, 0.27500004, 1.8500003, -0.25, 0.245, 1.8500003, -0.25, 0.245, 0, -0.25, 0.27500004, 0, -0.25, 0.27500004, 1.8500003, -0.25, 0.27500004, 0, -0.25, 0.27500004, 1.8500003, 0.25, 0.27500004, 1.8500003, -0.25, 0.27500004, 0, -0.25, 0.27500004, 0, 0.25, 0.27500004, 1.8500003, 0.25, 0.27500004, 0, 0.25, 0.245, 1.8500003, 0.25, 0.27500004, 1.8500003, 0.25, 0.27500004, 0, 0.25, 0.245, 0, 0.25, 0.245, 1.8500003, 0.25, 0.245, 0, -0.25, 0.27500004, 0, 0.25, 0.27500004, 0, -0.25, 0.245, 0, -0.25, 0.245, 0, 0.25, 0.27500004, 0, 0.25, 0.27500004, 1.8500003, -0.25, 0.245, 1.8500003, 0.25, 0.245, 1.8500003, -0.25, 0.27500004, 1.8500003, -0.25, 0.27500004, 1.8500003, 0.25, 0.245, 1.8500003, 0.25, -0.275, 0, 0.25, -0.275, 1.8500003, 0.22, -0.275, 1.8500003, 0.25, -0.275, 0, 0.25, -0.275, 0, 0.22, -0.275, 1.8500003, 0.22, -0.275, 0, 0.22, 0.2750001, 1.8500003, 0.22, -0.275, 1.8500003, 0.22, -0.275, 0, 0.22, 0.2750001, 0, 0.22, 0.2750001, 1.8500003, 0.22, 0.2750001, 0, 0.22, 0.2750001, 1.8500003, 0.25, 0.2750001, 1.8500003, 0.22, 0.2750001, 0, 0.22, 0.2750001, 0, 0.25, 0.2750001, 1.8500003, 0.25, 0.2750001, 0, 0.25, -0.275, 1.8500003, 0.25, 0.2750001, 1.8500003, 0.25, 0.2750001, 0, 0.25, -0.275, 0, 0.25, -0.275, 1.8500003, 0.25, -0.275, 0, 0.22, 0.2750001, 0, 0.25, 0.2750001, 0, 0.22, -0.275, 0, 0.22, -0.275, 0, 0.25, 0.2750001, 0, 0.25, 0.2750001, 1.8500003, 0.22, -0.275, 1.8500003, 0.25, -0.275, 1.8500003, 0.22, 0.2750001, 1.8500003, 0.22, 0.2750001, 1.8500003, 0.25, -0.275, 1.8500003, 0.25, -0.275, 0, 0.25, -0.275, 0.030000031, -0.25, -0.275, 0.030000031, 0.25, -0.275, 0, 0.25, -0.275, 0, -0.25, -0.275, 0.030000031, -0.25, -0.275, 0, -0.25, 0.2750001, 0.030000031, -0.25, -0.275, 0.030000031, -0.25, -0.275, 0, -0.25, 0.2750001, 0, -0.25, 0.2750001, 0.030000031, -0.25, 0.2750001, 0, -0.25, 0.2750001, 0.030000031, 0.25, 0.2750001, 0.030000031, -0.25, 0.2750001, 0, -0.25, 0.2750001, 0, 0.25, 0.2750001, 0.030000031, 0.25, 0.2750001, 0, 0.25, -0.275, 0.030000031, 0.25, 0.2750001, 0.030000031, 0.25, 0.2750001, 0, 0.25, -0.275, 0, 0.25, -0.275, 0.030000031, 0.25, -0.275, 0, -0.25, 0.2750001, 0, 0.25, 0.2750001, 0, -0.25, -0.275, 0, -0.25, -0.275, 0, 0.25, 0.2750001, 0, 0.25, 0.2750001, 0.030000031, -0.25, -0.275, 0.030000031, 0.25, -0.275, 0.030000031, -0.25, 0.2750001, 0.030000031, -0.25, 0.2750001, 0.030000031, 0.25, -0.275, 0.030000031, 0.25, -0.275, 1.8200002, 0.25, -0.275, 1.8500001, -0.25, -0.275, 1.8500001, 0.25, -0.275, 1.8200002, 0.25, -0.275, 1.8200002, -0.25, -0.275, 1.8500001, -0.25, -0.275, 1.8200002, -0.25, 0.2750001, 1.8500001, -0.25, -0.275, 1.8500001, -0.25, -0.275, 1.8200002, -0.25, 0.2750001, 1.8200002, -0.25, 0.2750001, 1.8500001, -0.25, 0.2750001, 1.8200002, -0.25, 0.2750001, 1.8500001, 0.25, 0.2750001, 1.8500001, -0.25, 0.2750001, 1.8200002, -0.25, 0.2750001, 1.8200002, 0.25, 0.2750001, 1.8500001, 0.25, 0.2750001, 1.8200002, 0.25, -0.275, 1.8500001, 0.25, 0.2750001, 1.8500001, 0.25, 0.2750001, 1.8200002, 0.25, -0.275, 1.8200002, 0.25, -0.275, 1.8500001, 0.25, -0.275, 1.8200002, -0.25, 0.2750001, 1.8200002, 0.25, 0.2750001, 1.8200002, -0.25, -0.275, 1.8200002, -0.25, -0.275, 1.8200002, 0.25, 0.2750001, 1.8200002, 0.25, 0.2750001, 1.8500001, -0.25, -0.275, 1.8500001, 0.25, -0.275, 1.8500001, -0.25, 0.2750001, 1.8500001, -0.25, 0.2750001, 1.8500001, 0.25, -0.275, 1.8500001, 0.25, -0.24499999, 0.6075001, 0.23, -0.24499999, 0.63250005, -0.21, -0.24499999, 0.63250005, 0.23, -0.24499999, 0.6075001, 0.23, -0.24499999, 0.6075001, -0.21, -0.24499999, 0.63250005, -0.21, -0.24499999, 0.6075001, -0.21, 0.245, 0.63250005, -0.21, -0.24499999, 0.63250005, -0.21, -0.24499999, 0.6075001, -0.21, 0.245, 0.6075001, -0.21, 0.245, 0.63250005, -0.21, 0.245, 0.6075001, -0.21, 0.245, 0.63250005, 0.23, 0.245, 0.63250005, -0.21, 0.245, 0.6075001, -0.21, 0.245, 0.6075001, 0.23, 0.245, 0.63250005, 0.23, 0.245, 0.6075001, 0.23, -0.24499999, 0.63250005, 0.23, 0.245, 0.63250005, 0.23, 0.245, 0.6075001, 0.23, -0.24499999, 0.6075001, 0.23, -0.24499999, 0.63250005, 0.23, -0.24499999, 0.6075001, -0.21, 0.245, 0.6075001, 0.23, 0.245, 0.6075001, -0.21, -0.24499999, 0.6075001, -0.21, -0.24499999, 0.6075001, 0.23, 0.245, 0.6075001, 0.23, 0.245, 0.63250005, -0.21, -0.24499999, 0.63250005, 0.23, -0.24499999, 0.63250005, -0.21, 0.245, 0.63250005, -0.21, 0.245, 0.63250005, 0.23, -0.24499999, 0.63250005, 0.23, -0.24499999, 1.2275001, 0.23, -0.24499999, 1.2525, -0.21, -0.24499999, 1.2525, 0.23, -0.24499999, 1.2275001, 0.23, -0.24499999, 1.2275001, -0.21, -0.24499999, 1.2525, -0.21, -0.24499999, 1.2275001, -0.21, 0.245, 1.2525, -0.21, -0.24499999, 1.2525, -0.21, -0.24499999, 1.2275001, -0.21, 0.245, 1.2275001, -0.21, 0.245, 1.2525, -0.21, 0.245, 1.2275001, -0.21, 0.245, 1.2525, 0.23, 0.245, 1.2525, -0.21, 0.245, 1.2275001, -0.21, 0.245, 1.2275001, 0.23, 0.245, 1.2525, 0.23, 0.245, 1.2275001, 0.23, -0.24499999, 1.2525, 0.23, 0.245, 1.2525, 0.23, 0.245, 1.2275001, 0.23, -0.24499999, 1.2275001, 0.23, -0.24499999, 1.2525, 0.23, -0.24499999, 1.2275001, -0.21, 0.245, 1.2275001, 0.23, 0.245, 1.2275001, -0.21, -0.24499999, 1.2275001, -0.21, -0.24499999, 1.2275001, 0.23, 0.245, 1.2275001, 0.23, 0.245, 1.2525, -0.21, -0.24499999, 1.2525, 0.23, -0.24499999, 1.2525, -0.21, 0.245, 1.2525, -0.21, 0.245, 1.2525, 0.23, -0.24499999, 1.2525, 0.23)
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_r1qwm"]
-resource_name = "Mat_Loker_Pintu"
-cull_mode = 2
-albedo_color = Color(0.76737565, 0.80363095, 0.7917869, 1)
-metallic = 0.4
-roughness = 0.5
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gwamw"]
-resource_name = "Mat_Loker_Gelap"
-cull_mode = 2
-albedo_color = Color(0.38109186, 0.4100209, 0.42358288, 1)
-metallic = 0.7
-roughness = 0.4
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_ynqyp"]
-_surfaces = [{
-"aabb": AABB(0, 0.02000004, -0.0125, 0.52, 1.81, 0.025),
-"format": 34896613377,
-"index_count": 36,
-"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYA"),
-"name": "Mat_Loker_Pintu",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 8,
-"vertex_data": PackedByteArray("AAAAAP//AAAAAP//AAAAAAAA/////wAAAAAAAAAAAAD/////AAAAAP//AAD//wAA////////AAD//wAAAAAAAA==")
-}, {
-"aabb": AABB(0.109999985, 0.94499993, -0.0425, 0.361, 0.724, 0.035),
-"format": 34896613377,
-"index_count": 180,
-"index_data": PackedByteArray("AAABAAIAAAADAAEABAACAAEAAwAEAAEABQAAAAIAAwAAAAUABAAGAAIABQACAAYAAwAHAAQAAwAFAAcABwAGAAQABwAFAAYACAAJAAoACAALAAkADAAKAAkACwAMAAkADQAIAAoACwAIAA0ADAAOAAoADQAKAA4ACwAPAAwACwANAA8ADwAOAAwADwANAA4AEAARABIAEAATABEAFAASABEAEwAUABEAFQAQABIAEwAQABUAFAAWABIAFQASABYAEwAXABQAEwAVABcAFwAWABQAFwAVABYAGAAZABoAGAAbABkAHAAaABkAGwAcABkAHQAYABoAGwAYAB0AHAAeABoAHQAaAB4AGwAfABwAGwAdAB8AHwAeABwAHwAdAB4AIAAhACIAIAAjACEAJAAiACEAIwAkACEAJQAgACIAIwAgACUAJAAmACIAJQAiACYAIwAnACQAIwAlACcAJwAmACQAJwAlACYA"),
-"name": "Mat_Loker_Gelap",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 40,
-"vertex_data": PackedByteArray("AACh+Qb1AAAAAP//4qsAAAAA//8G9QAAAACh+eKrAAC91P//4qsAAL3UofkG9QAAvdT//wb1AAC91KH54qsAAAAAuOkG9QAAAAAV8OKrAAAAABXwBvUAAAAAuOniqwAAvdQV8OKrAAC91LjpBvUAAL3UFfAG9QAAvdS46eKrAAAAAM/ZBvUAAAAALODiqwAAAAAs4Ab1AAAAAM/Z4qsAAL3ULODiqwAAvdTP2Qb1AAC91CzgBvUAAL3Uz9niqwAAAADlyQb1AAAAAEPQ4qsAAAAAQ9AG9QAAAADlyeKrAAC91EPQ4qsAAL3U5ckG9QAAvdRD0Ab1AAC91OXJ4qsAAGXwAAD//wAAZfDkJgAAAABl8OQm//8AAGXwAAAAAAAA///kJgAAAAD//wAA//8AAP//5Cb//wAA//8AAAAAAAA=")
-}]
-blend_shape_mode = 0
-
-[sub_resource type="ArrayMesh" id="ArrayMesh_et7di"]
-resource_name = "loker_medis_Cube_008"
-_surfaces = [{
-"aabb": AABB(0, 0.02000004, -0.0125, 0.52, 1.81, 0.025),
-"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
-"format": 34896613399,
-"index_count": 36,
-"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUA"),
-"material": SubResource("StandardMaterial3D_r1qwm"),
-"name": "Mat_Loker_Pintu",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 24,
-"vertex_data": PackedByteArray("AAAAAP//VNUAAP//AABU1QAA/////1TVAAAAAAAAVNUAAAAAAAD///////8AAP//AAD//wAA/////wAAAAD/////AAAAAFTV////////VNX/////AABU1f//AAD//1TV//8AAP///78AAP//////v/////////+/AAAAAP///78AAAAAAAD/v///AAD///+///8AAAAA/78AAAAA////v/////8AAP//AAD///////8AAP//AAD/////////////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
-}, {
-"aabb": AABB(0.109999985, 0.94499993, -0.0425, 0.361, 0.724, 0.035),
-"attribute_data": PackedByteArray("/1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8//1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8//1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8//1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8//1////+f/7//n////1//v/9f/7//n/9//5//v/9f/3//X/9//5//P/+f/3//X/8//1//P/+fAAD/n/8//18AAP8f/3//X/8//1//f/8f/z//n/9//9//P//f/3//n/8/"),
-"format": 34896613399,
-"index_count": 180,
-"index_data": PackedByteArray("AAABAAIAAAADAAEABAAFAAYABAAHAAUACAAJAAoACAALAAkADAANAA4ADAAPAA0AEAARABIAEAATABEAFAAVABYAFAAXABUAGAAZABoAGAAbABkAHAAdAB4AHAAfAB0AIAAhACIAIAAjACEAJAAlACYAJAAnACUAKAApACoAKAArACkALAAtAC4ALAAvAC0AMAAxADIAMAAzADEANAA1ADYANAA3ADUAOAA5ADoAOAA7ADkAPAA9AD4APAA/AD0AQABBAEIAQABDAEEARABFAEYARABHAEUASABJAEoASABLAEkATABNAE4ATABPAE0AUABRAFIAUABTAFEAVABVAFYAVABXAFUAWABZAFoAWABbAFkAXABdAF4AXABfAF0AYABhAGIAYABjAGEAZABlAGYAZABnAGUAaABpAGoAaABrAGkAbABtAG4AbABvAG0AcABxAHIAcABzAHEAdAB1AHYAdAB3AHUA"),
-"material": SubResource("StandardMaterial3D_gwamw"),
-"name": "Mat_Loker_Gelap",
-"primitive": 3,
-"uv_scale": Vector4(0, 0, 0, 0),
-"vertex_count": 120,
-"vertex_data": PackedByteArray("AACh+Qb1VNUAAP//4qtU1QAA//8G9VTVAACh+eKrVNUAAKH54qv//73U///iq///AAD//+Kr//+91KH54qv//73Uofniq1TVvdT//wb1VNW91P//4qtU1b3UofkG9VTVvdSh+Qb1/78AAP//BvX/v73U//8G9f+/AACh+Qb1/78AAKH54qv/v73UofkG9f+/vdSh+eKr/78AAKH5BvX/v73U///iq///AAD//wb1//8AAP//4qv//73U//8G9f//AAC46Qb1VNUAABXw4qtU1QAAFfAG9VTVAAC46eKrVNUAALjp4qv//73UFfDiq///AAAV8OKr//+91Ljp4qv//73UuOniq1TVvdQV8Ab1VNW91BXw4qtU1b3UuOkG9VTVvdS46Qb1/78AABXwBvX/v73UFfAG9f+/AAC46Qb1/78AALjp4qv/v73UuOkG9f+/vdS46eKr/78AALjpBvX/v73UFfDiq///AAAV8Ab1//8AABXw4qv//73UFfAG9f//AADP2Qb1VNUAACzg4qtU1QAALOAG9VTVAADP2eKrVNUAAM/Z4qv//73ULODiq///AAAs4OKr//+91M/Z4qv//73Uz9niq1TVvdQs4Ab1VNW91Czg4qtU1b3Uz9kG9VTVvdTP2Qb1/78AACzgBvX/v73ULOAG9f+/AADP2Qb1/78AAM/Z4qv/v73Uz9kG9f+/vdTP2eKr/78AAM/ZBvX/v73ULODiq///AAAs4Ab1//8AACzg4qv//73ULOAG9f//AADlyQb1VNUAAEPQ4qtU1QAAQ9AG9VTVAADlyeKrVNUAAOXJ4qv//73UQ9Diq///AABD0OKr//+91OXJ4qv//73U5cniq1TVvdRD0Ab1VNW91EPQ4qtU1b3U5ckG9VTVvdTlyQb1/78AAEPQBvX/v73UQ9AG9f+/AADlyQb1/78AAOXJ4qv/v73U5ckG9f+/vdTlyeKr/78AAOXJBvX/v73UQ9Diq///AABD0Ab1//8AAEPQ4qv//73UQ9AG9f//ZfAAAP//VNVl8OQmAABU1WXw5Cb//1TVZfAAAAAAVNVl8AAAAAD/////5CYAAP//ZfDkJgAA/////wAAAAD/////AAAAAFTV///kJv//VNX//+QmAABU1f//AAD//1TV//8AAP///79l8OQm////v///5Cb///+/ZfAAAP///79l8AAAAAD/v///AAD///+///8AAAAA/79l8AAA////v///5CYAAP//ZfDkJv////9l8OQmAAD/////5Cb/////VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/VNVU1VTVVNVU1VTVVNVU1f+//7//v/+//7//v/+//7+qKqoqqiqqKqoqqiqqKqoq/////////////////////wAA/38AAP9/AAD/fwAA/3//f/+//3//v/9//7//f/+/")
-}]
-blend_shape_mode = 0
-shadow_mesh = SubResource("ArrayMesh_ynqyp")
-
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_vlobw"]
-data = PackedVector3Array(0, 0.02000004, 0.0125, 0, 1.8299999, -0.0125, 0, 1.8299999, 0.0125, 0, 0.02000004, 0.0125, 0, 0.02000004, -0.0125, 0, 1.8299999, -0.0125, 0, 0.02000004, -0.0125, 0.52, 1.8299999, -0.0125, 0, 1.8299999, -0.0125, 0, 0.02000004, -0.0125, 0.52, 0.02000004, -0.0125, 0.52, 1.8299999, -0.0125, 0.52, 0.02000004, -0.0125, 0.52, 1.8299999, 0.0125, 0.52, 1.8299999, -0.0125, 0.52, 0.02000004, -0.0125, 0.52, 0.02000004, 0.0125, 0.52, 1.8299999, 0.0125, 0.52, 0.02000004, 0.0125, 0, 1.8299999, 0.0125, 0.52, 1.8299999, 0.0125, 0.52, 0.02000004, 0.0125, 0, 0.02000004, 0.0125, 0, 1.8299999, 0.0125, 0, 0.02000004, -0.0125, 0.52, 0.02000004, 0.0125, 0.52, 0.02000004, -0.0125, 0, 0.02000004, -0.0125, 0, 0.02000004, 0.0125, 0.52, 0.02000004, 0.0125, 0.52, 1.8299999, -0.0125, 0, 1.8299999, 0.0125, 0, 1.8299999, -0.0125, 0.52, 1.8299999, -0.0125, 0.52, 1.8299999, 0.0125, 0, 1.8299999, 0.0125, 0.109999985, 1.6509998, -0.009000011, 0.109999985, 1.6689999, -0.01900001, 0.109999985, 1.6689999, -0.009000011, 0.109999985, 1.6509998, -0.009000011, 0.109999985, 1.6509998, -0.01900001, 0.109999985, 1.6689999, -0.01900001, 0.109999985, 1.6509998, -0.01900001, 0.41, 1.6689999, -0.01900001, 0.109999985, 1.6689999, -0.01900001, 0.109999985, 1.6509998, -0.01900001, 0.41, 1.6509998, -0.01900001, 0.41, 1.6689999, -0.01900001, 0.41, 1.6509998, -0.01900001, 0.41, 1.6689999, -0.009000011, 0.41, 1.6689999, -0.01900001, 0.41, 1.6509998, -0.01900001, 0.41, 1.6509998, -0.009000011, 0.41, 1.6689999, -0.009000011, 0.41, 1.6509998, -0.009000011, 0.109999985, 1.6689999, -0.009000011, 0.41, 1.6689999, -0.009000011, 0.41, 1.6509998, -0.009000011, 0.109999985, 1.6509998, -0.009000011, 0.109999985, 1.6689999, -0.009000011, 0.109999985, 1.6509998, -0.01900001, 0.41, 1.6509998, -0.009000011, 0.41, 1.6509998, -0.01900001, 0.109999985, 1.6509998, -0.01900001, 0.109999985, 1.6509998, -0.009000011, 0.41, 1.6509998, -0.009000011, 0.41, 1.6689999, -0.01900001, 0.109999985, 1.6689999, -0.009000011, 0.109999985, 1.6689999, -0.01900001, 0.41, 1.6689999, -0.01900001, 0.41, 1.6689999, -0.009000011, 0.109999985, 1.6689999, -0.009000011, 0.109999985, 1.606, -0.009000011, 0.109999985, 1.624, -0.01900001, 0.109999985, 1.624, -0.009000011, 0.109999985, 1.606, -0.009000011, 0.109999985, 1.606, -0.01900001, 0.109999985, 1.624, -0.01900001, 0.109999985, 1.606, -0.01900001, 0.41, 1.624, -0.01900001, 0.109999985, 1.624, -0.01900001, 0.109999985, 1.606, -0.01900001, 0.41, 1.606, -0.01900001, 0.41, 1.624, -0.01900001, 0.41, 1.606, -0.01900001, 0.41, 1.624, -0.009000011, 0.41, 1.624, -0.01900001, 0.41, 1.606, -0.01900001, 0.41, 1.606, -0.009000011, 0.41, 1.624, -0.009000011, 0.41, 1.606, -0.009000011, 0.109999985, 1.624, -0.009000011, 0.41, 1.624, -0.009000011, 0.41, 1.606, -0.009000011, 0.109999985, 1.606, -0.009000011, 0.109999985, 1.624, -0.009000011, 0.109999985, 1.606, -0.01900001, 0.41, 1.606, -0.009000011, 0.41, 1.606, -0.01900001, 0.109999985, 1.606, -0.01900001, 0.109999985, 1.606, -0.009000011, 0.41, 1.606, -0.009000011, 0.41, 1.624, -0.01900001, 0.109999985, 1.624, -0.009000011, 0.109999985, 1.624, -0.01900001, 0.41, 1.624, -0.01900001, 0.41, 1.624, -0.009000011, 0.109999985, 1.624, -0.009000011, 0.109999985, 1.561, -0.009000011, 0.109999985, 1.579, -0.01900001, 0.109999985, 1.579, -0.009000011, 0.109999985, 1.561, -0.009000011, 0.109999985, 1.561, -0.01900001, 0.109999985, 1.579, -0.01900001, 0.109999985, 1.561, -0.01900001, 0.41, 1.579, -0.01900001, 0.109999985, 1.579, -0.01900001, 0.109999985, 1.561, -0.01900001, 0.41, 1.561, -0.01900001, 0.41, 1.579, -0.01900001, 0.41, 1.561, -0.01900001, 0.41, 1.579, -0.009000011, 0.41, 1.579, -0.01900001, 0.41, 1.561, -0.01900001, 0.41, 1.561, -0.009000011, 0.41, 1.579, -0.009000011, 0.41, 1.561, -0.009000011, 0.109999985, 1.579, -0.009000011, 0.41, 1.579, -0.009000011, 0.41, 1.561, -0.009000011, 0.109999985, 1.561, -0.009000011, 0.109999985, 1.579, -0.009000011, 0.109999985, 1.561, -0.01900001, 0.41, 1.561, -0.009000011, 0.41, 1.561, -0.01900001, 0.109999985, 1.561, -0.01900001, 0.109999985, 1.561, -0.009000011, 0.41, 1.561, -0.009000011, 0.41, 1.579, -0.01900001, 0.109999985, 1.579, -0.009000011, 0.109999985, 1.579, -0.01900001, 0.41, 1.579, -0.01900001, 0.41, 1.579, -0.009000011, 0.109999985, 1.579, -0.009000011, 0.109999985, 1.5159999, -0.009000011, 0.109999985, 1.5339999, -0.01900001, 0.109999985, 1.5339999, -0.009000011, 0.109999985, 1.5159999, -0.009000011, 0.109999985, 1.5159999, -0.01900001, 0.109999985, 1.5339999, -0.01900001, 0.109999985, 1.5159999, -0.01900001, 0.41, 1.5339999, -0.01900001, 0.109999985, 1.5339999, -0.01900001, 0.109999985, 1.5159999, -0.01900001, 0.41, 1.5159999, -0.01900001, 0.41, 1.5339999, -0.01900001, 0.41, 1.5159999, -0.01900001, 0.41, 1.5339999, -0.009000011, 0.41, 1.5339999, -0.01900001, 0.41, 1.5159999, -0.01900001, 0.41, 1.5159999, -0.009000011, 0.41, 1.5339999, -0.009000011, 0.41, 1.5159999, -0.009000011, 0.109999985, 1.5339999, -0.009000011, 0.41, 1.5339999, -0.009000011, 0.41, 1.5159999, -0.009000011, 0.109999985, 1.5159999, -0.009000011, 0.109999985, 1.5339999, -0.009000011, 0.109999985, 1.5159999, -0.01900001, 0.41, 1.5159999, -0.009000011, 0.41, 1.5159999, -0.01900001, 0.109999985, 1.5159999, -0.01900001, 0.109999985, 1.5159999, -0.009000011, 0.41, 1.5159999, -0.009000011, 0.41, 1.5339999, -0.01900001, 0.109999985, 1.5339999, -0.009000011, 0.109999985, 1.5339999, -0.01900001, 0.41, 1.5339999, -0.01900001, 0.41, 1.5339999, -0.009000011, 0.109999985, 1.5339999, -0.009000011, 0.449, 0.94499993, -0.0075000003, 0.449, 1.055, -0.0425, 0.449, 1.055, -0.0075000003, 0.449, 0.94499993, -0.0075000003, 0.449, 0.94499993, -0.0425, 0.449, 1.055, -0.0425, 0.449, 0.94499993, -0.0425, 0.471, 1.055, -0.0425, 0.449, 1.055, -0.0425, 0.449, 0.94499993, -0.0425, 0.471, 0.94499993, -0.0425, 0.471, 1.055, -0.0425, 0.471, 0.94499993, -0.0425, 0.471, 1.055, -0.0075000003, 0.471, 1.055, -0.0425, 0.471, 0.94499993, -0.0425, 0.471, 0.94499993, -0.0075000003, 0.471, 1.055, -0.0075000003, 0.471, 0.94499993, -0.0075000003, 0.449, 1.055, -0.0075000003, 0.471, 1.055, -0.0075000003, 0.471, 0.94499993, -0.0075000003, 0.449, 0.94499993, -0.0075000003, 0.449, 1.055, -0.0075000003, 0.449, 0.94499993, -0.0425, 0.471, 0.94499993, -0.0075000003, 0.471, 0.94499993, -0.0425, 0.449, 0.94499993, -0.0425, 0.449, 0.94499993, -0.0075000003, 0.471, 0.94499993, -0.0075000003, 0.471, 1.055, -0.0425, 0.449, 1.055, -0.0075000003, 0.449, 1.055, -0.0425, 0.471, 1.055, -0.0425, 0.471, 1.055, -0.0075000003, 0.449, 1.055, -0.0075000003)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qfh42"]
 resource_name = "M_Esya_Seti_40"
@@ -2116,62 +2002,6 @@ transform = Transform3D(0.99869144, 0, 0.051140755, 0, 1, 0, -0.051140755, 0, 0.
 [node name="StaticBody3D" parent="loker_medis2/Pintu_Loker" index="0" unique_id=1206524295]
 script = ExtResource("3_5e1da")
 
-[node name="loker_medis3" parent="." unique_id=298631761 instance=ExtResource("2_jnsq2")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -6.7293816, 0, 2.4118497)
-
-[node name="Pintu_Loker" parent="loker_medis3" index="1" unique_id=1850358664]
-transform = Transform3D(0.99869144, 0, 0.051140755, 0, 1, 0, -0.051140755, 0, 0.99869144, -0.26000023, 0, -0.26200008)
-
-[node name="StaticBody3D" parent="loker_medis3/Pintu_Loker" index="0" unique_id=1206524295]
-script = ExtResource("3_5e1da")
-
-[node name="Badan_Loker2" type="MeshInstance3D" parent="loker_medis3" unique_id=621521372]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.32828093, 0, 4.871481)
-mesh = SubResource("ArrayMesh_1so3k")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="loker_medis3/Badan_Loker2" unique_id=1523852964]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="loker_medis3/Badan_Loker2/StaticBody3D" unique_id=2122886727]
-shape = SubResource("ConcavePolygonShape3D_4d1fx")
-
-[node name="Pintu_Loker2" type="MeshInstance3D" parent="loker_medis3" unique_id=2117515246]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0.5914235, 0, 5.1303253)
-mesh = SubResource("ArrayMesh_et7di")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="loker_medis3/Pintu_Loker2" unique_id=1648745633]
-script = ExtResource("3_5e1da")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="loker_medis3/Pintu_Loker2/StaticBody3D" unique_id=587649647]
-shape = SubResource("ConcavePolygonShape3D_vlobw")
-
-[node name="loker_medis4" parent="." unique_id=1522801942 instance=ExtResource("2_jnsq2")]
-transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -7.319529, 0, 2.4573593)
-
-[node name="Pintu_Loker" parent="loker_medis4" index="1" unique_id=1850358664]
-transform = Transform3D(0.99869144, 0, 0.051140755, 0, 1, 0, -0.051140755, 0, 0.99869144, -0.26000023, 0, -0.26200008)
-
-[node name="StaticBody3D" parent="loker_medis4/Pintu_Loker" index="0" unique_id=1206524295]
-script = ExtResource("3_5e1da")
-
-[node name="Badan_Loker2" type="MeshInstance3D" parent="loker_medis4" unique_id=1192514675]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.85142183, 0, 4.969617)
-mesh = SubResource("ArrayMesh_1so3k")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="loker_medis4/Badan_Loker2" unique_id=288982707]
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="loker_medis4/Badan_Loker2/StaticBody3D" unique_id=123748173]
-shape = SubResource("ConcavePolygonShape3D_4d1fx")
-
-[node name="Pintu_Loker2" type="MeshInstance3D" parent="loker_medis4" unique_id=867800403]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -0.5882797, 0, 5.2284603)
-mesh = SubResource("ArrayMesh_et7di")
-
-[node name="StaticBody3D" type="StaticBody3D" parent="loker_medis4/Pintu_Loker2" unique_id=915033716]
-script = ExtResource("3_5e1da")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="loker_medis4/Pintu_Loker2/StaticBody3D" unique_id=1971744549]
-shape = SubResource("ConcavePolygonShape3D_vlobw")
-
 [node name="wheelchair_01_1k" parent="." unique_id=1865007005 instance=ExtResource("13_y8pfo")]
 transform = Transform3D(-0.9305787, 0, 0.36609185, 0, 1, 0, -0.36609185, 0, -0.9305787, -8.73272, -1.1920929e-07, -4.2534337)
 
@@ -2186,9 +2016,6 @@ transform = Transform3D(0.9861247, 0, 0.16600615, 0, 1, 0, -0.16600615, 0, 0.986
 
 [node name="StaticBody3D" parent="loker_medis5/Pintu_Loker" index="0" unique_id=1206524295]
 script = ExtResource("3_5e1da")
-
-[node name="kunci_rs" parent="loker_medis5" unique_id=2070939153 instance=ExtResource("10_qlrtk")]
-transform = Transform3D(-0.22168216, 0, -0.97511894, 0, 1, 0, 0.97511894, 0, -0.22168216, 0.06093788, 0.6405001, 0.0424335)
 
 [node name="loker_medis8" parent="." unique_id=1226739945 instance=ExtResource("2_jnsq2")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -13.120244, 0, -7.1825676)
@@ -2212,7 +2039,7 @@ script = ExtResource("3_5e1da")
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -12.561739, 0, -7.2363815)
 
 [node name="Pintu_Loker" parent="loker_medis7" index="1" unique_id=1850358664]
-transform = Transform3D(0.99869144, 0, 0.051140755, 0, 1, 0, -0.051140755, 0, 0.99869144, -0.26000023, 0, -0.26200008)
+transform = Transform3D(0.95956564, 0, 0.281485, 0, 1, 0, -0.281485, 0, 0.95956564, -0.26000023, 0, -0.26200008)
 
 [node name="StaticBody3D" parent="loker_medis7/Pintu_Loker" index="0" unique_id=1206524295]
 script = ExtResource("3_5e1da")
@@ -2274,13 +2101,31 @@ transform = Transform3D(0.99869144, 0, 0.051140755, 0, 1, 0, -0.051140755, 0, 0.
 [node name="StaticBody3D" parent="loker_medis13/Pintu_Loker" index="0" unique_id=1206524295]
 script = ExtResource("3_5e1da")
 
+[node name="loker_medis16" parent="." unique_id=625272117 instance=ExtResource("2_jnsq2")]
+transform = Transform3D(0.9962563, 0, -0.08644862, 0, 1, 0, 0.08644862, 0, 0.9962563, -6.4138803, 0, -2.1752987)
+
+[node name="Pintu_Loker" parent="loker_medis16" index="1" unique_id=1850358664]
+transform = Transform3D(0.99869144, 0, 0.051140755, 0, 1, 0, -0.051140755, 0, 0.99869144, -0.26000023, 0, -0.26200008)
+
+[node name="StaticBody3D" parent="loker_medis16/Pintu_Loker" index="0" unique_id=1206524295]
+script = ExtResource("3_5e1da")
+
 [node name="loker_medis14" parent="." unique_id=1748678896 instance=ExtResource("2_jnsq2")]
 transform = Transform3D(0.9984917, 0, -0.05490524, 0, 1, 0, 0.05490524, 0, 0.9984917, -7.425071, 0, 7.119252)
 
 [node name="Pintu_Loker" parent="loker_medis14" index="1" unique_id=1850358664]
-transform = Transform3D(0.99869144, 0, 0.051140755, 0, 1, 0, -0.051140755, 0, 0.99869144, -0.26000023, 0, -0.26200008)
+transform = Transform3D(0.6038717, 0, 0.7970816, 0, 1, 0, -0.7970816, 0, 0.6038717, -0.26000023, 0, -0.26200008)
 
 [node name="StaticBody3D" parent="loker_medis14/Pintu_Loker" index="0" unique_id=1206524295]
+script = ExtResource("3_5e1da")
+
+[node name="loker_medis15" parent="." unique_id=490003645 instance=ExtResource("2_jnsq2")]
+transform = Transform3D(0.9984917, 0, -0.05490524, 0, 1, 0, 0.05490524, 0, 0.9984917, -6.988299, 0, -2.2433481)
+
+[node name="Pintu_Loker" parent="loker_medis15" index="1" unique_id=1850358664]
+transform = Transform3D(0.6038717, 0, 0.7970816, 0, 1, 0, -0.7970816, 0, 0.6038717, -0.26000023, 0, -0.26200008)
+
+[node name="StaticBody3D" parent="loker_medis15/Pintu_Loker" index="0" unique_id=1206524295]
 script = ExtResource("3_5e1da")
 
 [node name="Object_6" type="MeshInstance3D" parent="." unique_id=1767680698]
@@ -2625,11 +2470,16 @@ transform = Transform3D(-0.99932605, 0, 0.036707476, 0, 1, 0, -0.036707476, 0, -
 [node name="dining_chair_02_1k7" parent="." unique_id=1122182271 instance=ExtResource("28_b6sru")]
 transform = Transform3D(0.9957445, 0, -0.09215625, 0, 1, 0, 0.09215625, 0, 0.9957445, -7.0794125, 0, -5.7953143)
 
+[node name="kunci_rs" parent="." unique_id=2070939153 instance=ExtResource("10_qlrtk")]
+transform = Transform3D(0.22168225, 0, 0.97511894, 0, 1, 0, -0.97511894, 0, 0.22168225, -13.181182, 0.6405001, -3.736579)
+
+[node name="StaticBody3D" parent="kunci_rs/Kunci_RS" parent_id_path=PackedInt32Array(2070939153, 1829890116) index="0" unique_id=1434322721]
+script = ExtResource("29_dlk0e")
+IdKunci = "Kunci_202"
+
 [editable path="ruang_perawat_201"]
 [editable path="loker_medis"]
 [editable path="loker_medis2"]
-[editable path="loker_medis3"]
-[editable path="loker_medis4"]
 [editable path="loker_medis5"]
 [editable path="loker_medis8"]
 [editable path="loker_medis6"]
@@ -2639,5 +2489,8 @@ transform = Transform3D(0.9957445, 0, -0.09215625, 0, 1, 0, 0.09215625, 0, 0.995
 [editable path="loker_medis11"]
 [editable path="loker_medis12"]
 [editable path="loker_medis13"]
+[editable path="loker_medis16"]
 [editable path="loker_medis14"]
+[editable path="loker_medis15"]
 [editable path="Medicinal Cabinet"]
+[editable path="kunci_rs"]

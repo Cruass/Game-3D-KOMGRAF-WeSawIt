@@ -4,6 +4,9 @@
 [ext_resource type="Material" uid="uid://dwrn2lnu5fwlc" path="res://Asset/Textures/lantai_keramik/Tiles141_1K-JPG.tres" id="2_oc0es"]
 [ext_resource type="Material" uid="uid://do5evkikq68bs" path="res://Asset/Textures/dinding/Wallpaper001A_1K-JPG.tres" id="3_lv8qi"]
 [ext_resource type="PackedScene" uid="uid://bmwnuhgjcqck5" path="res://Asset/python/sahizidan/pintu_bangsal.glb" id="4_88skb"]
+[ext_resource type="PackedScene" uid="uid://clgip4pejcshe" path="res://Asset/python/irfan/Barang/kunci_rs.glb" id="4_c3een"]
+[ext_resource type="Script" uid="uid://kb4r0xs13trc" path="res://Script/KunciInteraktif.cs" id="5_662ie"]
+[ext_resource type="Script" uid="uid://ctshsg2a41k87" path="res://Script/PintuDanGembok.cs" id="5_igcrg"]
 [ext_resource type="PackedScene" uid="uid://cu1m8vi84wygk" path="res://Asset/python/sahizidan/kursi_tunggu.glb" id="5_jd145"]
 [ext_resource type="PackedScene" uid="uid://b14csvnslcr1o" path="res://Asset/external/wheelchair_01/wheelchair_01_1k.gltf" id="6_igcrg"]
 [ext_resource type="PackedScene" uid="uid://dx0m00bcyxyp8" path="res://Asset/external/wet_floor_sign_01/WetFloorSign_01_1k.gltf" id="7_8d7ut"]
@@ -13,14 +16,27 @@
 
 [node name="gedung_rs_lt2" parent="." unique_id=639540965 instance=ExtResource("1_cfiqd")]
 
-[node name="Lantai_Lt2" parent="gedung_rs_lt2" index="0" unique_id=1938749305]
+[node name="Lantai_Lt2" parent="gedung_rs_lt2" index="0" unique_id=538757588]
 material_override = ExtResource("2_oc0es")
 
-[node name="Dinding_Lt2" parent="gedung_rs_lt2" index="1" unique_id=1020941579]
+[node name="Dinding_Lt2" parent="gedung_rs_lt2" index="1" unique_id=1275233982]
 material_override = ExtResource("3_lv8qi")
+
+[node name="kunci_rs" parent="gedung_rs_lt2/Dinding_Lt2/StaticBody3D" parent_id_path=PackedInt32Array(639540965, 1253497244) index="1" unique_id=2070939153 instance=ExtResource("4_c3een")]
+transform = Transform3D(0.03117202, 0.94298685, 0.331367, -0.9994541, 0.03303864, 0, -0.010947914, -0.3311861, 0.94350195, 0.34678093, 0.90194, -7.405974)
+
+[node name="StaticBody3D" parent="gedung_rs_lt2/Dinding_Lt2/StaticBody3D/kunci_rs/Kunci_RS" parent_id_path=PackedInt32Array(2070939153, 1829890116) index="0" unique_id=1434322721]
+script = ExtResource("5_662ie")
+IdKunci = "Kunci_201"
+NamaTampilan = "Kunci Ruang Perawat"
 
 [node name="Pintu_Kamar_204" parent="." unique_id=452746384 instance=ExtResource("4_88skb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.5)
+
+[node name="StaticBody3D" parent="Pintu_Kamar_204/Daun_Pintu" parent_id_path=PackedInt32Array(452746384, 284015973) index="1" unique_id=1661299151]
+script = ExtResource("5_igcrg")
+IdKunciDibutuhkan = "Kunci_204"
+NamaObjek = "Pintu Kamar 204"
 
 [node name="Pintu_Tangga_Lt2" parent="." unique_id=1677120670 instance=ExtResource("4_88skb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.5)
@@ -28,8 +44,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.5)
 [node name="Pintu_Perawat_201" parent="." unique_id=1789814704 instance=ExtResource("4_88skb")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 0, 0)
 
+[node name="StaticBody3D" parent="Pintu_Perawat_201/Daun_Pintu" parent_id_path=PackedInt32Array(1789814704, 284015973) index="1" unique_id=1661299151]
+script = ExtResource("5_igcrg")
+IdKunciDibutuhkan = "Kunci_201"
+NamaObjek = "Pintu Ruang Perawat"
+
 [node name="Pintu_Operasi_202" parent="." unique_id=1387728717 instance=ExtResource("4_88skb")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 0, 0)
+
+[node name="StaticBody3D" parent="Pintu_Operasi_202/Daun_Pintu" parent_id_path=PackedInt32Array(1387728717, 284015973) index="1" unique_id=1661299151]
+script = ExtResource("5_igcrg")
+IdKunciDibutuhkan = "Kunci_202"
 
 [node name="kursi_tunggu" parent="." unique_id=1759107059 instance=ExtResource("5_jd145")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -2, 0, 4.8)
@@ -59,3 +84,7 @@ transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -1, 0, -6.9)
 transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 1.9, 0, -6.9)
 
 [editable path="gedung_rs_lt2"]
+[editable path="gedung_rs_lt2/Dinding_Lt2/StaticBody3D/kunci_rs"]
+[editable path="Pintu_Kamar_204"]
+[editable path="Pintu_Perawat_201"]
+[editable path="Pintu_Operasi_202"]

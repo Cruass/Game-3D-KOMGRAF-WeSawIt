@@ -9,15 +9,19 @@
 [ext_resource type="PackedScene" uid="uid://guvpkpu2lqmj" path="res://Asset/external/dining_chair_02/dining_chair_02_1k.gltf" id="7_qnsgh"]
 [ext_resource type="PackedScene" uid="uid://b14csvnslcr1o" path="res://Asset/external/wheelchair_01/wheelchair_01_1k.gltf" id="8_8ex2g"]
 [ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="9_ekkhl"]
+[ext_resource type="Script" uid="uid://khktdmha7qk6" path="res://Script/LokerInteraktif.cs" id="10_8ex2g"]
+[ext_resource type="PackedScene" uid="uid://clgip4pejcshe" path="res://Asset/python/irfan/Barang/kunci_rs.glb" id="10_sa06j"]
+[ext_resource type="PackedScene" uid="uid://dkua5twfu2sum" path="res://player.tscn" id="11_i3uph"]
+[ext_resource type="Script" uid="uid://kb4r0xs13trc" path="res://Script/KunciInteraktif.cs" id="11_qnsgh"]
 
 [node name="KamarPasien204" type="Node3D" unique_id=2059149835]
 
 [node name="kamar_pasien_204" parent="." unique_id=588601788 instance=ExtResource("1_glb")]
 
-[node name="Lantai_Kamar204" parent="kamar_pasien_204" index="0" unique_id=1471786177]
+[node name="Lantai_Kamar204" parent="kamar_pasien_204" index="0" unique_id=881469453]
 material_override = ExtResource("2_lantai")
 
-[node name="Dinding_Kamar204" parent="kamar_pasien_204" index="1" unique_id=1265458280]
+[node name="Dinding_Kamar204" parent="kamar_pasien_204" index="1" unique_id=1218923285]
 material_override = ExtResource("3_dinding")
 
 [node name="ranjang_pasien" parent="." unique_id=152424275 instance=ExtResource("4_8f6mc")]
@@ -38,4 +42,23 @@ transform = Transform3D(0.70710677, 0, 0.70710677, 0, 1, 0, -0.70710677, 0, 0.70
 [node name="loker_medis" parent="." unique_id=887223464 instance=ExtResource("9_ekkhl")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0, 13)
 
+[node name="Pintu_Loker" parent="loker_medis" index="1" unique_id=1850358664]
+transform = Transform3D(0.9846652, 0, 0.17445478, 0, 1, 0, -0.17445478, 0, 0.9846652, -0.26, 0, -0.26200008)
+
+[node name="StaticBody3D" parent="loker_medis/Pintu_Loker" index="0" unique_id=1206524295]
+script = ExtResource("10_8ex2g")
+
+[node name="kunci_rs" parent="loker_medis" unique_id=2070939153 instance=ExtResource("10_sa06j")]
+transform = Transform3D(0.15426423, 0, 0.98802966, 0, 1, 0, -0.98802966, 0, 0.15426423, -0.014911175, 0.6405001, -0.05995083)
+
+[node name="StaticBody3D" parent="loker_medis/kunci_rs/Kunci_RS" parent_id_path=PackedInt32Array(2070939153, 1829890116) index="0" unique_id=1434322721]
+script = ExtResource("11_qnsgh")
+IdKunci = "Kunci_204"
+NamaTampilan = "Kunci Kamar 204"
+
+[node name="CharacterBody3D" parent="." unique_id=1929475748 instance=ExtResource("11_i3uph")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7978308, 0.6761972, 11.993962)
+
 [editable path="kamar_pasien_204"]
+[editable path="loker_medis"]
+[editable path="loker_medis/kunci_rs"]
