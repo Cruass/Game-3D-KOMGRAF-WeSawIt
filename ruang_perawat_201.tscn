@@ -2180,7 +2180,7 @@ shape = SubResource("ConcavePolygonShape3D_mxvoo")
 transform = Transform3D(-0.998936, 0, -0.046118036, 0, 1, 0, 0.046118036, 0, -0.998936, -11.399452, 2.3841858e-07, 6.936915)
 
 [node name="Sketchfab_Scene" parent="metal_office_desk_1k" unique_id=1801053781 instance=ExtResource("17_8kp2r")]
-transform = Transform3D(0.09999994, 0, -4.656613e-10, 0, 0.1, 0, 4.656613e-10, 0, 0.09999994, -0.4627819, 0.7964103, 12.324099)
+transform = Transform3D(0.09999992, 0, -9.313226e-10, 0, 0.1, 0, 9.313226e-10, 0, 0.09999992, -0.3704939, 0.8263247, 11.710078)
 
 [node name="metal_office_desk_1k2" parent="." unique_id=1940506191 instance=ExtResource("15_pmt8w")]
 transform = Transform3D(-0.998936, 0, -0.046118036, 0, 1, 0, 0.046118036, 0, -0.998936, -7.0896177, 2.3841858e-07, -5.376798)

@@ -16,6 +16,7 @@
 [ext_resource type="PackedScene" path="res://Asset/python/rayhan/Barang/lampu_neon_kedip.tscn" id="14_vivmo"]
 [ext_resource type="PackedScene" uid="uid://clgip4pejcshe" path="res://Asset/python/irfan/Barang/kunci_rs.glb" id="15_vivmo"]
 [ext_resource type="Script" uid="uid://kb4r0xs13trc" path="res://Script/KunciInteraktif.cs" id="16_2cqfq"]
+[ext_resource type="Script" uid="uid://cbxi137pihh48" path="res://Script/MainMenu.cs" id="17_yaehf"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ryps3"]
 resource_name = "Material_1"
@@ -441,7 +442,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.23974, 2.7300093, -6.5534
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.91562515, 3.08045, -2.081757)
 
 [node name="CharacterBody3D" parent="." unique_id=1929475748 instance=ExtResource("12_player")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22211456, 2.8753214, 6.377496)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9532474, 3.2799902, 6.5443077)
 
 [node name="kunci_rs" parent="." unique_id=2070939153 instance=ExtResource("15_vivmo")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77032125, 0.068960354, 4.5029798)
@@ -450,6 +451,62 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77032125, 0.068960354, 4.5
 script = ExtResource("16_2cqfq")
 IdKunci = "Kunci_Teralis"
 NamaTampilan = "Kunci Gembok Teralis"
+
+[node name="KameraMenu" type="Camera3D" parent="." unique_id=1857731905]
+transform = Transform3D(1, 0, 0, 0, 0.9453234, 0.3261344, 0, -0.3261344, 0.9453234, -1.0730954, 4.801004, -6.481124)
+
+[node name="LayerMainMenu" type="CanvasLayer" parent="." unique_id=413438731]
+layer = 10
+
+[node name="MainMenu" type="Control" parent="LayerMainMenu" unique_id=2078566201 node_paths=PackedStringArray("KameraMenu", "TombolMulai", "TombolKeluar")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("17_yaehf")
+KameraMenu = NodePath("../../KameraMenu")
+TombolMulai = NodePath("VBoxContainer/TombolMulai")
+TombolKeluar = NodePath("VBoxContainer/TombolKeluar")
+
+[node name="ColorRect" type="ColorRect" parent="LayerMainMenu/MainMenu" unique_id=2016675494]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0.39215687)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="LayerMainMenu/MainMenu" unique_id=1293778802]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="LayerMainMenu/MainMenu/VBoxContainer" unique_id=667802255]
+layout_mode = 2
+theme_override_font_sizes/font_size = 50
+text = "SUNYI"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="TombolMulai" type="Button" parent="LayerMainMenu/MainMenu/VBoxContainer" unique_id=280987318]
+layout_mode = 2
+text = "Mulai Bermain"
+
+[node name="TombolKeluar" type="Button" parent="LayerMainMenu/MainMenu/VBoxContainer" unique_id=1818575073]
+layout_mode = 2
+text = "Keluar"
 
 [editable path="Node3D"]
 [editable path="Node3D/Sketchfab_Scene"]
