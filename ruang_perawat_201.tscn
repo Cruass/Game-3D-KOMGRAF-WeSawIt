@@ -16,7 +16,6 @@
 [ext_resource type="PackedScene" uid="uid://ctibr00ed0i61" path="res://Asset/pocong_scary/scene.gltf" id="14_kngdn"]
 [ext_resource type="PackedScene" uid="uid://crdvxwdsudsmv" path="res://Asset/external/metal_office_desk/metal_office_desk_1k.gltf" id="15_pmt8w"]
 [ext_resource type="PackedScene" uid="uid://bth1yg8tn2js1" path="res://Asset/external/Window/scene.gltf" id="16_pmt8w"]
-[ext_resource type="PackedScene" path="res://loker_biasa.tscn" id="17_7dgsc"]
 [ext_resource type="PackedScene" uid="uid://bq31hf2t5gifx" path="res://Asset/external/easy_to_order_oxycodone_online/scene.gltf" id="17_8kp2r"]
 [ext_resource type="PackedScene" uid="uid://bsq88bpii8icy" path="res://Asset/external/ceramic_vase_02/ceramic_vase_02_1k.gltf" id="17_b6sru"]
 [ext_resource type="PackedScene" uid="uid://c5yc707bop8mo" path="res://Asset/external/cardboard_box_01/cardboard_box_01_1k.gltf" id="18_8kp2r"]
@@ -2186,9 +2185,6 @@ transform = Transform3D(0.9995585, 0, 0.029709987, 0, 1, 0, -0.029709987, 0, 0.9
 
 [node name="Sketchfab_Scene" parent="metal_office_desk_1k3" unique_id=1082921124 instance=ExtResource("17_8kp2r")]
 transform = Transform3D(0.09999994, 0, -4.656613e-10, 0, 0.1, 0, 4.656613e-10, 0, 0.09999994, -3.97229, 0.8213871, 10.88089)
-
-[node name="LokerBiasa" parent="metal_office_desk_1k3" unique_id=683452663 instance=ExtResource("17_7dgsc")]
-transform = Transform3D(0.9995586, 0, -0.029709991, 0, 1, 0, 0.029709991, 0, 0.9995586, -2.0048466, -2.3841858e-07, 3.8013165)
 
 [node name="metal_office_desk_1k7" parent="." unique_id=1872286132 instance=ExtResource("15_pmt8w")]
 transform = Transform3D(-0.998936, 0, -0.046118036, 0, 1, 0, 0.046118036, 0, -0.998936, -7.0896177, 2.3841858e-07, 4.4939857)
