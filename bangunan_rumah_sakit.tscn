@@ -11,6 +11,8 @@
 [ext_resource type="PackedScene" uid="uid://clgip4pejcshe" path="res://Asset/python/irfan/Barang/kunci_rs.glb" id="8_cwhmd"]
 [ext_resource type="PackedScene" uid="uid://c7h8pi48fcq7e" path="res://Asset/python/irfan/Barang/panel_keypad.glb" id="9_mqssc"]
 [ext_resource type="PackedScene" uid="uid://c7lebpjj6qvca" path="res://Asset/python/irfan/Barang/gembok_teralis.glb" id="10_8862m"]
+[ext_resource type="Script" uid="uid://fxgwpw5pn2yb" path="res://Script/PanelKeypadInteraktif.cs" id="11_fbbah"]
+[ext_resource type="Script" uid="uid://c3s1hwx7pklbs" path="res://Script/PopupKeypadUI.cs" id="13_e1pim"]
 
 [node name="BangunanRumahSakit" type="Node3D" unique_id=901351846]
 
@@ -19,20 +21,20 @@
 [node name="gedung_rs_lt1" parent="Struktur" unique_id=1654893635 instance=ExtResource("1_rr05x")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.054749012, 0.060960293, -0.050616264)
 
-[node name="Lantai_Lt1" parent="Struktur/gedung_rs_lt1" index="0" unique_id=1752236051]
+[node name="Lantai_Lt1" parent="Struktur/gedung_rs_lt1" index="0" unique_id=1799562935]
 material_override = ExtResource("2_11ak8")
 
 [node name="Pintu_Tangga_Lt1" parent="Struktur" unique_id=452746384 instance=ExtResource("2_bnmac")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -7.5)
 
-[node name="StaticBody3D" parent="Struktur/Pintu_Tangga_Lt1/Daun_Pintu" parent_id_path=PackedInt32Array(452746384, 1071544107) index="1" unique_id=455582578]
+[node name="StaticBody3D" parent="Struktur/Pintu_Tangga_Lt1/Daun_Pintu" parent_id_path=PackedInt32Array(452746384, 284015973) index="1" unique_id=1661299151]
 script = ExtResource("4_8862m")
 ButuhKunci = false
 
 [node name="Pintu_RekamMedis_102" parent="Struktur" unique_id=1773351268 instance=ExtResource("2_bnmac")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 6, 0, 3.375)
 
-[node name="StaticBody3D" parent="Struktur/Pintu_RekamMedis_102/Daun_Pintu" parent_id_path=PackedInt32Array(1773351268, 1071544107) index="1" unique_id=455582578]
+[node name="StaticBody3D" parent="Struktur/Pintu_RekamMedis_102/Daun_Pintu" parent_id_path=PackedInt32Array(1773351268, 284015973) index="1" unique_id=1661299151]
 script = ExtResource("4_8862m")
 ButuhKunci = false
 NamaObjek = "Pintu Rekam Medis 102"
@@ -40,7 +42,7 @@ NamaObjek = "Pintu Rekam Medis 102"
 [node name="Pintu_Farmasi_101" parent="Struktur" unique_id=1232554149 instance=ExtResource("2_bnmac")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -6, 0, 3.375)
 
-[node name="StaticBody3D" parent="Struktur/Pintu_Farmasi_101/Daun_Pintu" parent_id_path=PackedInt32Array(1232554149, 1071544107) index="1" unique_id=455582578]
+[node name="StaticBody3D" parent="Struktur/Pintu_Farmasi_101/Daun_Pintu" parent_id_path=PackedInt32Array(1232554149, 284015973) index="1" unique_id=1661299151]
 script = ExtResource("4_8862m")
 ButuhKunci = false
 NamaObjek = "Pintu Farmasi 101"
@@ -85,10 +87,131 @@ transform = Transform3D(0.8660254, 0, 0.5, 0, 1, 0, -0.5, 0, 0.8660254, 3.8, 1.3
 [node name="panel_keypad" parent="." unique_id=52069839 instance=ExtResource("9_mqssc")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.52651, 1.6042454, 7.3489633)
 
+[node name="StaticBody3D" parent="panel_keypad/Panel_Keypad" parent_id_path=PackedInt32Array(52069839, 151601450) index="0" unique_id=299826493 node_paths=PackedStringArray("PopupKeypad", "GembokTeralis")]
+script = ExtResource("11_fbbah")
+PopupKeypad = NodePath("../../../CanvasLayer/Control")
+GembokTeralis = NodePath("../../../gembok_teralis")
+
 [node name="gembok_teralis" parent="." unique_id=1041239224 instance=ExtResource("10_8862m")]
 transform = Transform3D(1.360669, 0, 0, 0, 1, 0, 0, 0, 1, -0.06535262, 0.0655849, 7.324406)
+
+[node name="StaticBody3D" parent="gembok_teralis/Gembok_Teralis" parent_id_path=PackedInt32Array(1041239224, 1238143768) index="0" unique_id=2137025660 node_paths=PackedStringArray("ObjekTarget")]
+script = ExtResource("4_8862m")
+IdKunciDibutuhkan = "Kunci_Teralis"
+NamaObjek = "Gembok Tralis"
+HilangSaatDibuka = true
+ObjekTarget = NodePath("../..")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1716507098]
+
+[node name="Control" type="Control" parent="CanvasLayer" unique_id=1574948596 node_paths=PackedStringArray("LabelTampilanPin", "LabelStatus", "PintuKeluar")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("13_e1pim")
+LabelTampilanPin = NodePath("PanelContainer/VBoxContainer/LabelTampilanPin")
+LabelStatus = NodePath("PanelContainer/VBoxContainer/LabelStatus")
+PintuKeluar = NodePath("../../Struktur/pintu_keluar")
+
+[node name="PanelContainer" type="PanelContainer" parent="CanvasLayer/Control" unique_id=867386779]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/Control/PanelContainer" unique_id=1352807097]
+layout_mode = 2
+
+[node name="LabelTampilanPin" type="Label" parent="CanvasLayer/Control/PanelContainer/VBoxContainer" unique_id=499985139]
+layout_mode = 2
+text = "---"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LabelStatus" type="Label" parent="CanvasLayer/Control/PanelContainer/VBoxContainer" unique_id=509041137]
+layout_mode = 2
+text = "Masukkan 3 digit PIN"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="GridContainer" type="GridContainer" parent="CanvasLayer/Control/PanelContainer/VBoxContainer" unique_id=168025553]
+layout_mode = 2
+columns = 3
+
+[node name="Button" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=663900882]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "1"
+
+[node name="Button2" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=250889660]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "2"
+
+[node name="Button3" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=1752313283]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "3"
+
+[node name="Button4" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=574309444]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "4"
+
+[node name="Button5" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=653570877]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "5"
+
+[node name="Button6" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=1735644307]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "6"
+
+[node name="Button7" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=450600887]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "7"
+
+[node name="Button8" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=1706312799]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "8"
+
+[node name="Button9" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=1705407786]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "9"
+
+[node name="Button10" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=984888574]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "Hapus"
+
+[node name="Button11" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=144171667]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "0"
+
+[node name="Button12" type="Button" parent="CanvasLayer/Control/PanelContainer/VBoxContainer/GridContainer" unique_id=848100232]
+custom_minimum_size = Vector2(60, 50)
+layout_mode = 2
+text = "OK"
 
 [editable path="Struktur/gedung_rs_lt1"]
 [editable path="Struktur/Pintu_Tangga_Lt1"]
 [editable path="Struktur/Pintu_RekamMedis_102"]
 [editable path="Struktur/Pintu_Farmasi_101"]
+[editable path="panel_keypad"]
+[editable path="gembok_teralis"]

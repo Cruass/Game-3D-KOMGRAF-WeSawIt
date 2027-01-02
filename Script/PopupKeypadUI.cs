@@ -20,6 +20,41 @@ public partial class PopupKeypadUI : Control
     {
         Visible = false;
         ProcessMode = ProcessModeEnum.Always;
+        HubungkanTombolOtomatis(this);
+    }
+
+    /// <summary>
+    /// Otomatis menghubungkan semua node Button di dalam popup berdasarkan teksnya ("0"-"9", "Hapus", "OK", "Tutup"),
+    /// supaya tidak perlu menyambungkan signal satu per satu di Inspector.
+    /// </summary>
+    private void HubungkanTombolOtomatis(Node induk)
+    {
+        foreach (Node anak in induk.GetChildren())
+        {
+            if (anak is Button tombol && tombol.GetSignalConnectionList(BaseButton.SignalName.Pressed).Count == 0)
+            {
+                string teks = tombol.Text.Trim();
+                if (teks.Length == 1 && char.IsDigit(teks[0]))
+                {
+                    string angka = teks;
+                    tombol.Pressed += () => TekanAngka(angka);
+                }
+                else if (teks.Equals("Hapus", System.StringComparison.OrdinalIgnoreCase) || teks.Equals("C", System.StringComparison.OrdinalIgnoreCase))
+                {
+                    tombol.Pressed += TekanHapus;
+                }
+                else if (teks.Equals("OK", System.StringComparison.OrdinalIgnoreCase) || teks.Equals("Enter", System.StringComparison.OrdinalIgnoreCase))
+                {
+                    tombol.Pressed += TekanOk;
+                }
+                else if (teks.Equals("Tutup", System.StringComparison.OrdinalIgnoreCase) || teks.Equals("Batal", System.StringComparison.OrdinalIgnoreCase))
+                {
+                    tombol.Pressed += TutupPopup;
+                }
+            }
+
+            HubungkanTombolOtomatis(anak);
+        }
     }
 
     public override void _UnhandledInput(InputEvent @event)

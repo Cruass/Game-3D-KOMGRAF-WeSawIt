@@ -11,6 +11,12 @@
 [ext_resource type="PackedScene" uid="uid://b14csvnslcr1o" path="res://Asset/external/wheelchair_01/wheelchair_01_1k.gltf" id="6_igcrg"]
 [ext_resource type="PackedScene" uid="uid://dx0m00bcyxyp8" path="res://Asset/external/wet_floor_sign_01/WetFloorSign_01_1k.gltf" id="7_8d7ut"]
 [ext_resource type="PackedScene" uid="uid://bsq88bpii8icy" path="res://Asset/external/ceramic_vase_02/ceramic_vase_02_1k.gltf" id="8_c3een"]
+[ext_resource type="PackedScene" uid="uid://b511cwb4omvik" path="res://Asset/kuntilanak_merah_scary/scene.gltf" id="10_662ie"]
+[ext_resource type="Script" uid="uid://bsh5b1slxl8e" path="res://Script/HantuHilangDekat.cs" id="11_0ovao"]
+[ext_resource type="PackedScene" uid="uid://ctibr00ed0i61" path="res://Asset/pocong_scary/scene.gltf" id="14_jodwo"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_71t0d"]
+size = Vector3(1, 2.050293, 1)
 
 [node name="LobiLantai2" type="Node3D" unique_id=1035288221]
 
@@ -21,14 +27,6 @@ material_override = ExtResource("2_oc0es")
 
 [node name="Dinding_Lt2" parent="gedung_rs_lt2" index="1" unique_id=1275233982]
 material_override = ExtResource("3_lv8qi")
-
-[node name="kunci_rs" parent="gedung_rs_lt2/Dinding_Lt2/StaticBody3D" parent_id_path=PackedInt32Array(639540965, 1253497244) index="1" unique_id=2070939153 instance=ExtResource("4_c3een")]
-transform = Transform3D(0.03117202, 0.94298685, 0.331367, -0.9994541, 0.03303864, 0, -0.010947914, -0.3311861, 0.94350195, 0.34678093, 0.90194, -7.405974)
-
-[node name="StaticBody3D" parent="gedung_rs_lt2/Dinding_Lt2/StaticBody3D/kunci_rs/Kunci_RS" parent_id_path=PackedInt32Array(2070939153, 1829890116) index="0" unique_id=1434322721]
-script = ExtResource("5_662ie")
-IdKunci = "Kunci_201"
-NamaTampilan = "Kunci Ruang Perawat"
 
 [node name="Pintu_Kamar_204" parent="." unique_id=452746384 instance=ExtResource("4_88skb")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 7.5)
@@ -83,8 +81,92 @@ transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, -1, 0, -6.9)
 [node name="Vas4" parent="." unique_id=796313042 instance=ExtResource("8_c3een")]
 transform = Transform3D(2.5, 0, 0, 0, 2.5, 0, 0, 0, 2.5, 1.9, 0, -6.9)
 
+[node name="kunti" parent="." unique_id=1873704384 instance=ExtResource("10_662ie")]
+transform = Transform3D(1, 0, 0, 0, 0.99019223, 0.13971172, 0, -0.13971172, 0.99019223, -0.3217616, 0.14154977, -6.467962)
+
+[node name="Skeleton3D" parent="kunti/Sketchfab_model/kuntilanak_merah_and_rig_fbx/RootNode/Armature/Object_4" parent_id_path=PackedInt32Array(1873704384, 235971958) index="0" unique_id=1955217873]
+bones/0/position = Vector3(23.33899, 22.599182, 19.689713)
+bones/0/rotation = Quaternion(-2.9802326e-08, 0, 0, 1)
+bones/0/scale = Vector3(1, 0.9999999, 0.9999999)
+bones/2/position = Vector3(7.5054355, -9.562414, -0.3704738)
+bones/2/rotation = Quaternion(0.9729635, 0.03812706, -0.0025651723, -0.22777581)
+bones/2/scale = Vector3(1.0000054, 1.0000005, 1.0000083)
+bones/3/position = Vector3(4.140694e-06, 36.994442, 2.0093432e-05)
+bones/3/scale = Vector3(0.9999999, 1.0000013, 0.9999992)
+bones/4/position = Vector3(8.264452e-06, 43.637722, -4.9025548e-05)
+bones/4/rotation = Quaternion(-0.22586977, -0.1333546, -0.1718746, 0.949557)
+bones/4/scale = Vector3(1.0000008, 1.0000006, 0.999999)
+bones/5/position = Vector3(-1.0192725e-05, 12.633965, -1.3507855e-05)
+bones/5/rotation = Quaternion(-0.033582963, 0.060622174, -0.069369845, 0.9951809)
+bones/5/scale = Vector3(1.0000001, 1.0000018, 0.9999976)
+bones/6/position = Vector3(-7.917154, -8.252977, -2.8694239)
+bones/6/rotation = Quaternion(0.9597163, -0.070261285, 0.04887412, -0.26761785)
+bones/6/scale = Vector3(1.0000001, 1, 1.0000015)
+bones/8/position = Vector3(-2.277331e-06, 39.96186, -3.500142e-05)
+bones/8/rotation = Quaternion(-0.022436747, 0.21878058, 0.38334104, 0.8970403)
+bones/8/scale = Vector3(1.0000001, 0.99999964, 0.9999991)
+bones/14/position = Vector3(-1.3118344e-05, 13.8007765, 7.7778815e-05)
+bones/14/rotation = Quaternion(0.33114028, -0.61038166, 0.36794055, 0.6183851)
+bones/14/scale = Vector3(1.0000001, 1.0000001, 1.000001)
+bones/15/position = Vector3(2.0789481e-05, 21.384956, 8.5884585e-06)
+bones/15/rotation = Quaternion(0.31089547, -0.13467696, -0.008416718, 0.9408163)
+bones/15/scale = Vector3(0.9999997, 0.9999992, 1.0000001)
+bones/16/position = Vector3(2.849953e-05, 22.491632, 7.863613e-06)
+bones/16/rotation = Quaternion(0.30312744, -0.038252085, -0.03580028, 0.95150876)
+bones/16/scale = Vector3(1, 0.99999946, 1.0000004)
+bones/18/position = Vector3(-2.460245e-06, 14.09144, 6.110855e-05)
+bones/18/rotation = Quaternion(0.46272376, -0.16975059, -0.5112288, 0.70407146)
+bones/18/scale = Vector3(1.0000001, 0.9999988, 1.0000002)
+bones/19/position = Vector3(8.7211465e-06, 19.243608, 4.6179604e-05)
+bones/19/rotation = Quaternion(-0.008678381, 0.73996425, -0.1656335, 0.65187657)
+bones/19/scale = Vector3(0.9999991, 0.9999994, 0.9999998)
+bones/20/position = Vector3(1.8304545e-05, 23.227571, 9.237788e-06)
+bones/20/rotation = Quaternion(0.22020152, 0.42884922, -0.080398224, 0.872431)
+bones/20/scale = Vector3(0.9999998, 0.99999976, 1)
+bones/22/position = Vector3(5.5747355e-06, 6.8196554, 5.4906428e-05)
+bones/22/rotation = Quaternion(0.50699013, -0.014864353, 0.17085978, 0.8447171)
+bones/22/scale = Vector3(1.0000002, 1.0000001, 1.0000002)
+bones/23/position = Vector3(-4.5711063e-06, 25.647274, -8.1536665)
+bones/23/rotation = Quaternion(-0.007363302, -0.05001598, 0.015464877, 0.99860156)
+bones/23/scale = Vector3(1, 0.99999994, 0.99999976)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="kunti" unique_id=430021046]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.051357746, 1.2638435, 0.20911789)
+light_color = Color(1, 0, 0, 1)
+omni_range = 3.0
+
+[node name="AreaHilangKunti" type="Area3D" parent="." unique_id=646182492 node_paths=PackedStringArray("Hantu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.64244163, -6.725634)
+script = ExtResource("11_0ovao")
+Hantu = NodePath("../kunti")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AreaHilangKunti" unique_id=1342570509]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5251465, 0)
+shape = SubResource("BoxShape3D_71t0d")
+
+[node name="kunci_rs" parent="." unique_id=2070939153 instance=ExtResource("4_c3een")]
+transform = Transform3D(-0.0014915764, -0.04512188, 0.9989804, -0.9994542, 0.033038642, -6.172191e-10, -0.033004954, -0.9984351, -0.045146495, -0.26315188, 1.3419379, -6.4430437)
+
+[node name="StaticBody3D" parent="kunci_rs/Kunci_RS" parent_id_path=PackedInt32Array(2070939153, 1829890116) index="0" unique_id=1434322721]
+script = ExtResource("5_662ie")
+IdKunci = "Kunci_201"
+NamaTampilan = "Kunci Ruang Perawat"
+
+[node name="pocong" parent="." unique_id=2050259885 instance=ExtResource("14_jodwo")]
+transform = Transform3D(0.01592348, 0.1994878, 0.97977096, -0.003241697, 0.97990024, -0.19946146, -0.9998679, 0, 0.016250102, -6.1882133, 0.9140588, -0.022535563)
+
+[node name="AreaHilangPocong" type="Area3D" parent="." unique_id=1227237456 node_paths=PackedStringArray("Hantu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.278199, 0.80077994, 0.093464136)
+script = ExtResource("11_0ovao")
+Hantu = NodePath("../pocong")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="AreaHilangPocong" unique_id=45220301]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5251465, 0)
+shape = SubResource("BoxShape3D_71t0d")
+
 [editable path="gedung_rs_lt2"]
-[editable path="gedung_rs_lt2/Dinding_Lt2/StaticBody3D/kunci_rs"]
 [editable path="Pintu_Kamar_204"]
 [editable path="Pintu_Perawat_201"]
 [editable path="Pintu_Operasi_202"]
+[editable path="kunti"]
+[editable path="kunci_rs"]

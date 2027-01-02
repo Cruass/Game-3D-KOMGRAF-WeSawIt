@@ -10,9 +10,12 @@
 [ext_resource type="PackedScene" uid="uid://b7geirldp4ve7" path="res://bangunan_rumah_sakit.tscn" id="8_5vw27"]
 [ext_resource type="PackedScene" uid="uid://dqkf2dbyr1tls" path="res://ruang_rekam_medis_102.tscn" id="9_kek77"]
 [ext_resource type="PackedScene" uid="uid://c28wkc8kqmcv3" path="res://ruang_farmasi_101.tscn" id="10_4c57u"]
+[ext_resource type="PackedScene" uid="uid://dkua5twfu2sum" path="res://player.tscn" id="12_player"]
 [ext_resource type="PackedScene" uid="uid://5njirel1bdnn" path="res://tangga.tscn" id="13_w48qg"]
 [ext_resource type="PackedScene" uid="uid://cw2r0sblt8w3j" path="res://denah_lantai_2.tscn" id="13_ycdy4"]
 [ext_resource type="PackedScene" path="res://Asset/python/rayhan/Barang/lampu_neon_kedip.tscn" id="14_vivmo"]
+[ext_resource type="PackedScene" uid="uid://clgip4pejcshe" path="res://Asset/python/irfan/Barang/kunci_rs.glb" id="15_vivmo"]
+[ext_resource type="Script" uid="uid://kb4r0xs13trc" path="res://Script/KunciInteraktif.cs" id="16_2cqfq"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ryps3"]
 resource_name = "Material_1"
@@ -397,7 +400,7 @@ skeleton = NodePath("..")
 transform = Transform3D(1, 2.5840217e-09, 1.3064449e-08, -2.584022e-09, 1, 4.5546777e-08, -1.3064449e-08, -4.5546777e-08, 1, 9.594193e-06, 1.4567745e-05, -6.544615e-06)
 
 [node name="Sketchfab_Scene2" parent="." unique_id=1210118234 instance=ExtResource("4_ycdy4")]
-transform = Transform3D(0.001, 0, 0, 0, 0.001, 0, 0, 0, 0.001, -0.3309949, 0, 1.0747173)
+transform = Transform3D(0.00040094074, 0, 0.0002273439, 0, 0.00039495443, 0, -0.00017806668, 0, 0.0005118949, 2.3154054, 0.46382082, 2.8378634)
 
 [node name="Sketchfab_Scene3" type="Node3D" parent="." unique_id=2114039289]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.9639759, 0.8968543, 0.5250511)
@@ -437,5 +440,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10.23974, 2.7300093, -6.5534
 [node name="Node3D2" parent="." unique_id=138724084 instance=ExtResource("13_ycdy4")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.91562515, 3.08045, -2.081757)
 
+[node name="CharacterBody3D" parent="." unique_id=1929475748 instance=ExtResource("12_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.22211456, 2.8753214, 6.377496)
+
+[node name="kunci_rs" parent="." unique_id=2070939153 instance=ExtResource("15_vivmo")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.77032125, 0.068960354, 4.5029798)
+
+[node name="StaticBody3D" parent="kunci_rs/Kunci_RS" parent_id_path=PackedInt32Array(2070939153, 1829890116) index="0" unique_id=1434322721]
+script = ExtResource("16_2cqfq")
+IdKunci = "Kunci_Teralis"
+NamaTampilan = "Kunci Gembok Teralis"
+
 [editable path="Node3D"]
 [editable path="Node3D/Sketchfab_Scene"]
+[editable path="kunci_rs"]

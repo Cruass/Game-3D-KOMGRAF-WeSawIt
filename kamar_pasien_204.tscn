@@ -11,7 +11,6 @@
 [ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="9_ekkhl"]
 [ext_resource type="Script" uid="uid://khktdmha7qk6" path="res://Script/LokerInteraktif.cs" id="10_8ex2g"]
 [ext_resource type="PackedScene" uid="uid://clgip4pejcshe" path="res://Asset/python/irfan/Barang/kunci_rs.glb" id="10_sa06j"]
-[ext_resource type="PackedScene" uid="uid://dkua5twfu2sum" path="res://player.tscn" id="11_i3uph"]
 [ext_resource type="Script" uid="uid://kb4r0xs13trc" path="res://Script/KunciInteraktif.cs" id="11_qnsgh"]
 
 [node name="KamarPasien204" type="Node3D" unique_id=2059149835]
@@ -55,9 +54,6 @@ transform = Transform3D(0.15426423, 0, 0.98802966, 0, 1, 0, -0.98802966, 0, 0.15
 script = ExtResource("11_qnsgh")
 IdKunci = "Kunci_204"
 NamaTampilan = "Kunci Kamar 204"
-
-[node name="CharacterBody3D" parent="." unique_id=1929475748 instance=ExtResource("11_i3uph")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7978308, 0.6761972, 11.993962)
 
 [editable path="kamar_pasien_204"]
 [editable path="loker_medis"]
