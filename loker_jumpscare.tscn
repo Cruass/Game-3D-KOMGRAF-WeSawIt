@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="1_loker"]
+[ext_resource type="PackedScene" uid="uid://ctibr00ed0i61" path="res://Asset/pocong_scary/scene.gltf" id="2_pocong"]
+[ext_resource type="Script" uid="uid://khktdmha7qk6" path="res://Script/LokerInteraktif.cs" id="3_script"]
+
+[node name="LokerJumpscare" instance=ExtResource("1_loker")]
+
+[node name="pocong" parent="Badan_Loker" index="1" instance=ExtResource("2_pocong")]
+transform = Transform3D(-0.99770814, 0, -0.06766316, 0, 1, 0, 0.06766316, 0, -0.99770814, 0.01315403, 0.898686, -0.072404146)
+
+[node name="OmniLight3D" type="OmniLight3D" parent="Badan_Loker/pocong"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.017775536, 0.5755951, 0.26210463)
+light_color = Color(1, 0, 0, 1)
+light_energy = 0.167
+omni_range = 2.0
+
+[node name="StaticBody3D" parent="Pintu_Loker" index="0" node_paths=PackedStringArray("HantuJumpscare")]
+script = ExtResource("3_script")
+AdalahJumpscare = true
+HantuJumpscare = NodePath("../../Badan_Loker/pocong")

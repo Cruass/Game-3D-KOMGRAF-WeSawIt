@@ -16,6 +16,7 @@
 [ext_resource type="PackedScene" uid="uid://ctibr00ed0i61" path="res://Asset/pocong_scary/scene.gltf" id="14_kngdn"]
 [ext_resource type="PackedScene" uid="uid://crdvxwdsudsmv" path="res://Asset/external/metal_office_desk/metal_office_desk_1k.gltf" id="15_pmt8w"]
 [ext_resource type="PackedScene" uid="uid://bth1yg8tn2js1" path="res://Asset/external/Window/scene.gltf" id="16_pmt8w"]
+[ext_resource type="PackedScene" path="res://loker_biasa.tscn" id="17_7dgsc"]
 [ext_resource type="PackedScene" uid="uid://bq31hf2t5gifx" path="res://Asset/external/easy_to_order_oxycodone_online/scene.gltf" id="17_8kp2r"]
 [ext_resource type="PackedScene" uid="uid://bsq88bpii8icy" path="res://Asset/external/ceramic_vase_02/ceramic_vase_02_1k.gltf" id="17_b6sru"]
 [ext_resource type="PackedScene" uid="uid://c5yc707bop8mo" path="res://Asset/external/cardboard_box_01/cardboard_box_01_1k.gltf" id="18_8kp2r"]
@@ -30,6 +31,7 @@
 [ext_resource type="PackedScene" uid="uid://guvpkpu2lqmj" path="res://Asset/external/dining_chair_02/dining_chair_02_1k.gltf" id="28_b6sru"]
 [ext_resource type="Texture2D" uid="uid://dhoijbry4kllw" path="res://Asset/external/rainbow-series/textures/RainbowSeries_GL_Normal.png" id="28_dlk0e"]
 [ext_resource type="Script" uid="uid://kb4r0xs13trc" path="res://Script/KunciInteraktif.cs" id="29_dlk0e"]
+[ext_resource type="PackedScene" path="res://loker_jumpscare.tscn" id="31_ojac3"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_u2v4b"]
 resource_name = "M_Esya_Seti_40"
@@ -2018,15 +2020,6 @@ transform = Transform3D(0.9861247, 0, 0.16600615, 0, 1, 0, -0.16600615, 0, 0.986
 [node name="StaticBody3D" parent="loker_medis5/Pintu_Loker" index="0" unique_id=1206524295]
 script = ExtResource("3_5e1da")
 
-[node name="loker_medis8" parent="." unique_id=1226739945 instance=ExtResource("2_jnsq2")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -13.120244, 0, -7.1825676)
-
-[node name="Pintu_Loker" parent="loker_medis8" index="1" unique_id=1850358664]
-transform = Transform3D(0.99869144, 0, 0.051140755, 0, 1, 0, -0.051140755, 0, 0.99869144, -0.26000023, 0, -0.26200008)
-
-[node name="StaticBody3D" parent="loker_medis8/Pintu_Loker" index="0" unique_id=1206524295]
-script = ExtResource("3_5e1da")
-
 [node name="loker_medis6" parent="." unique_id=831996471 instance=ExtResource("2_jnsq2")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -12.561739, 0, -3.6941454)
 
@@ -2034,15 +2027,6 @@ transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -12.
 transform = Transform3D(0.99869144, 0, 0.051140755, 0, 1, 0, -0.051140755, 0, 0.99869144, -0.26000023, 0, -0.26200008)
 
 [node name="StaticBody3D" parent="loker_medis6/Pintu_Loker" index="0" unique_id=1206524295]
-script = ExtResource("3_5e1da")
-
-[node name="loker_medis7" parent="." unique_id=1611556193 instance=ExtResource("2_jnsq2")]
-transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, -12.561739, 0, -7.2363815)
-
-[node name="Pintu_Loker" parent="loker_medis7" index="1" unique_id=1850358664]
-transform = Transform3D(0.95956564, 0, 0.281485, 0, 1, 0, -0.281485, 0, 0.95956564, -0.26000023, 0, -0.26200008)
-
-[node name="StaticBody3D" parent="loker_medis7/Pintu_Loker" index="0" unique_id=1206524295]
 script = ExtResource("3_5e1da")
 
 [node name="loker_medis9" parent="." unique_id=1592933458 instance=ExtResource("2_jnsq2")]
@@ -2103,15 +2087,6 @@ transform = Transform3D(0.9192043, 0, 0.39378074, 0, 1, 0, -0.39378074, 0, 0.919
 script = ExtResource("3_5e1da")
 AdalahJumpscare = true
 HantuJumpscare = NodePath("../../Badan_Loker/pocong")
-
-[node name="loker_medis13" parent="." unique_id=398694434 instance=ExtResource("2_jnsq2")]
-transform = Transform3D(0.9962563, 0, -0.08644862, 0, 1, 0, 0.08644862, 0, 0.9962563, -6.866575, 0, 7.1694603)
-
-[node name="Pintu_Loker" parent="loker_medis13" index="1" unique_id=1850358664]
-transform = Transform3D(0.99869144, 0, 0.051140755, 0, 1, 0, -0.051140755, 0, 0.99869144, -0.26000023, 0, -0.26200008)
-
-[node name="StaticBody3D" parent="loker_medis13/Pintu_Loker" index="0" unique_id=1206524295]
-script = ExtResource("3_5e1da")
 
 [node name="loker_medis16" parent="." unique_id=625272117 instance=ExtResource("2_jnsq2")]
 transform = Transform3D(0.9962563, 0, -0.08644862, 0, 1, 0, 0.08644862, 0, 0.9962563, -6.4138803, 0, -2.1752987)
@@ -2210,7 +2185,10 @@ transform = Transform3D(0.09999994, 0, -4.656613e-10, 0, 0.1, 0, 4.656613e-10, 0
 transform = Transform3D(0.9995585, 0, 0.029709987, 0, 1, 0, -0.029709987, 0, 0.9995585, -7.0896177, 2.3841858e-07, -4.4150844)
 
 [node name="Sketchfab_Scene" parent="metal_office_desk_1k3" unique_id=1082921124 instance=ExtResource("17_8kp2r")]
-transform = Transform3D(0.09999994, 0, -4.656613e-10, 0, 0.1, 0, 4.656613e-10, 0, 0.09999994, -0.4627819, 0.7964103, 12.324099)
+transform = Transform3D(0.09999994, 0, -4.656613e-10, 0, 0.1, 0, 4.656613e-10, 0, 0.09999994, -3.97229, 0.8213871, 10.88089)
+
+[node name="LokerBiasa" parent="metal_office_desk_1k3" unique_id=683452663 instance=ExtResource("17_7dgsc")]
+transform = Transform3D(0.9995586, 0, -0.029709991, 0, 1, 0, 0.029709991, 0, 0.9995586, -2.0048466, -2.3841858e-07, 3.8013165)
 
 [node name="metal_office_desk_1k7" parent="." unique_id=1872286132 instance=ExtResource("15_pmt8w")]
 transform = Transform3D(-0.998936, 0, -0.046118036, 0, 1, 0, 0.046118036, 0, -0.998936, -7.0896177, 2.3841858e-07, 4.4939857)
@@ -2507,18 +2485,24 @@ transform = Transform3D(0.22168225, 0, 0.97511894, 0, 1, 0, -0.97511894, 0, 0.22
 script = ExtResource("29_dlk0e")
 IdKunci = "Kunci_202"
 
+[node name="LokerJumpscare" parent="." unique_id=1009129096 instance=ExtResource("31_ojac3")]
+transform = Transform3D(-0.99998885, 0, 0.0047436096, 0, 1, 0, -0.0047436096, 0, -0.99998885, -13.0760565, 0.027950823, -7.101849)
+
+[node name="LokerJumpscare2" parent="." unique_id=227757121 instance=ExtResource("31_ojac3")]
+transform = Transform3D(-0.99965984, 0, 0.026080186, 0, 1, 0, -0.026080186, 0, -0.99965984, -12.479303, 0.021434665, -7.099133)
+
+[node name="LokerJumpscare3" parent="." unique_id=369627365 instance=ExtResource("31_ojac3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6.829732, 0.018120646, 7.118628)
+
 [editable path="ruang_perawat_201"]
 [editable path="loker_medis"]
 [editable path="loker_medis2"]
 [editable path="loker_medis5"]
-[editable path="loker_medis8"]
 [editable path="loker_medis6"]
-[editable path="loker_medis7"]
 [editable path="loker_medis9"]
 [editable path="loker_medis10"]
 [editable path="loker_medis11"]
 [editable path="loker_medis12"]
-[editable path="loker_medis13"]
 [editable path="loker_medis16"]
 [editable path="loker_medis17"]
 [editable path="loker_medis14"]

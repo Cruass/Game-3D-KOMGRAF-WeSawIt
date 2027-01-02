@@ -1,0 +1,9 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" uid="uid://qhr3gpegohsi" path="res://Asset/python/irfan/Barang/loker_medis.glb" id="1_loker"]
+[ext_resource type="Script" uid="uid://khktdmha7qk6" path="res://Script/LokerInteraktif.cs" id="2_script"]
+
+[node name="LokerBiasa" instance=ExtResource("1_loker")]
+
+[node name="StaticBody3D" parent="Pintu_Loker" index="0"]
+script = ExtResource("2_script")
